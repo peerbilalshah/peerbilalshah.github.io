@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>Bilal Ahmad Shah | Data Analyst | Srinagar, Kashmir</title>
+  <meta name="description" content="Bilal Ahmad Shah — Data Analyst from Srinagar, Kashmir. BCA graduate from University of Kashmir. Certified in Python for Data Science (IBM), AWS Machine Learning, Power BI, and job simulations with Lloyds, Deloitte, BCG, Tata, British Airways & Commonwealth Bank." />
+  <meta name="keywords" content="Bilal Ahmad Shah, Data Analyst, Kashmir, Python, Data Analytics, Power BI, IBM Certification, AWS, Forage, Machine Learning, BCA University of Kashmir, NIELIT" />
+  <meta name="author" content="Bilal Ahmad Shah" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://peerbilalshah.github.io" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bilal Ahmad Shah | Data Analyst" />
+  <meta property="og:description" content="Data Analyst from Kashmir. Python | Analytics | Power BI | ML Enthusiast." />
+  <meta property="og:url" content="https://peerbilalshah.github.io" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bilal Ahmad Shah | Data Analyst" />
+  <meta name="twitter:description" content="Data Analyst from Srinagar, Kashmir. BCA from University of Kashmir." />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bilal Ahmad Shah",
+    "jobTitle": "Data Analyst",
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Kashmir" },
+      { "@type": "EducationalOrganization", "name": "National Institute of Electronics & Information Technology (NIELIT)" }
+    ],
+    "email": "peerbilalshah90@gmail.com",
+    "url": "https://github.com/peerbilalshah",
+    "sameAs": [
+      "https://github.com/peerbilalshah",
+      "https://www.linkedin.com/in/peer-bilal-shah-62b924286"
+    ],
+    "knowsAbout": ["Data Analysis", "Python", "Data Analytics", "Power BI", "Machine Learning"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #f6f8fb;
+      --border: #e3e8ef;
+      --text: #1b2430;
+      --muted: #5b6776;
+      --accent: #2456d6;
+      --accent-soft: #eaf0fd;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; }
+
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 1.5rem; }
+
+    /* NAV */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1000px; margin: 0 auto; padding: 0.9rem 1.5rem;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .nav-logo { font-weight: 700; text-decoration: none; }
+    .nav-links { display: flex; gap: 1.6rem; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.92rem; }
+    .nav-links a:hover { color: var(--accent); }
+
+    /* SECTIONS */
+    section { padding: 4.5rem 0; }
+    section.alt { background: var(--bg-soft); }
+    .section-title {
+      font-size: 1.6rem; font-weight: 700; margin-bottom: 2rem;
+    }
+
+    /* HERO */
+    .hero { padding: 5.5rem 0 4.5rem; }
+    .hero-tag {
+      display: inline-block;
+      background: var(--accent-soft); color: var(--accent);
+      font-size: 0.85rem; font-weight: 500;
+      padding: 0.3rem 0.8rem; border-radius: 999px;
+      margin-bottom: 1.2rem;
+    }
+    .hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.15; font-weight: 700; }
+    .hero-role { font-size: 1.3rem; color: var(--accent); font-weight: 600; margin: 0.6rem 0 1.2rem; }
+    .hero-desc { max-width: 560px; color: var(--muted); margin-bottom: 2rem; }
+    .btns { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 0.65rem 1.4rem; border-radius: 6px;
+      font-size: 0.92rem; font-weight: 500; text-decoration: none;
+      border: 1px solid var(--accent);
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: #1a43b0; }
+    .btn-outline { color: var(--accent); }
+    .btn-outline:hover { background: var(--accent-soft); }
+
+    /* ABOUT */
+    .about-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 3rem; }
+    .about-text p { color: var(--muted); margin-bottom: 1rem; }
+    .about-text strong { color: var(--text); font-weight: 600; }
+    .info-list { margin-top: 1.5rem; display: grid; gap: 0.8rem; }
+    .info-row { display: flex; gap: 0.8rem; font-size: 0.95rem; }
+    .info-key { width: 90px; color: var(--muted); flex-shrink: 0; }
+
+    .bars h3 { font-size: 1rem; margin-bottom: 1.2rem; }
+    .bar { margin-bottom: 1rem; }
+    .bar-top { display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 0.3rem; }
+    .bar-track { height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; }
+    .bar-fill { height: 100%; background: var(--accent); border-radius: 3px; }
+
+    /* CERTS */
+    .grid {
+      display: grid; gap: 1.2rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .card {
+      background: var(--bg); border: 1px solid var(--border);
+      border-radius: 8px; padding: 1.4rem;
+    }
+    .card-issuer { font-size: 0.8rem; color: var(--accent); font-weight: 500; margin-bottom: 0.3rem; }
+    .card-title { font-size: 1.05rem; font-weight: 600; line-height: 1.35; margin-bottom: 0.5rem; }
+    .card-desc { font-size: 0.9rem; color: var(--muted); }
+    .card-desc strong { color: var(--text); font-weight: 600; }
+
+    /* SKILLS */
+    .tags { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .tag {
+      background: var(--bg-soft); border: 1px solid var(--border);
+      padding: 0.35rem 0.9rem; border-radius: 999px; font-size: 0.88rem;
+    }
+
+    /* EDUCATION */
+    .edu { display: grid; gap: 1rem; }
+    .edu-item {
+      border: 1px solid var(--border); border-left: 3px solid var(--accent);
+      background: var(--bg); border-radius: 6px; padding: 1.2rem 1.4rem;
+    }
+    .edu-year { font-size: 0.82rem; color: var(--muted); }
+    .edu-degree { font-weight: 600; font-size: 1.05rem; margin: 0.15rem 0; }
+    .edu-inst { color: var(--muted); font-size: 0.92rem; }
+
+    /* CONTACT */
+    .contact p { color: var(--muted); max-width: 520px; margin-bottom: 1.5rem; }
+    .contact-list { display: grid; gap: 0.8rem; max-width: 420px; }
+    .contact-link {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 0.9rem 1.1rem; border: 1px solid var(--border); border-radius: 6px;
+      text-decoration: none; background: var(--bg);
+    }
+    .contact-link:hover { border-color: var(--accent); }
+    .contact-label { font-size: 0.8rem; color: var(--muted); }
+    .contact-val { font-size: 0.95rem; }
+
+    /* FOOTER */
+    footer { border-top: 1px solid var(--border); padding: 1.5rem 0; text-align: center; color: var(--muted); font-size: 0.85rem; }
+
+    @media (max-width: 800px) {
+      .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .nav-links { gap: 1rem; }
+      .nav-links a { font-size: 0.85rem; }
+      section { padding: 3.5rem 0; }
+    }
+    @media (max-width: 560px) {
+      .nav-links li:nth-child(n+4):not(:last-child) { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#home">Bilal Ahmad Shah</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home" aria-label="Introduction">
+    <div class="container">
+      <span class="hero-tag">Available for opportunities · Srinagar, Kashmir</span>
+      <h1>Bilal Ahmad Shah</h1>
+      <p class="hero-role">Data Analyst</p>
+      <p class="hero-desc">
+        Transforming raw data into meaningful insights. Passionate about
+        machine learning, analytics, and the art of making numbers tell stories.
+        Based in the Valley of Kashmir.
+      </p>
+      <div class="btns">
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        <a href="https://github.com/peerbilalshah" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub Profile</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="alt" id="about" aria-label="About Bilal Ahmad Shah">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm <strong>Bilal Ahmad Shah</strong>, a <strong>Data Analyst</strong> from <strong>Srinagar, Kashmir</strong>. I'm on a mission to become a proficient data professional who bridges the gap between data and decisions.
+          </p>
+          <p>
+            With a foundation in <strong>Bachelor of Computer Applications (BCA)</strong> from the <strong>University of Kashmir</strong> and a diploma from <strong>NIELIT</strong>, I've developed strong analytical and programming fundamentals. My academic background, combined with hands-on industry simulations, has given me practical exposure to real-world data challenges.
+          </p>
+          <p>
+            I'm certified in <strong>Python for Data Science</strong> by IBM (Cognitive Class), <strong>Machine Learning Terminology and Process</strong> by AWS, and have completed job simulations with <strong>Lloyds Banking Group</strong>, <strong>Deloitte Australia</strong>, <strong>BCG</strong>, <strong>Tata</strong>, <strong>British Airways</strong> and <strong>Commonwealth Bank</strong> through Forage — giving me a taste of industry expectations from day one.
+          </p>
+          <div class="info-list">
+            <div class="info-row"><span class="info-key">Location</span><span>Srinagar, Jammu &amp; Kashmir, India</span></div>
+            <div class="info-row"><span class="info-key">Education</span><span>BCA — University of Kashmir</span></div>
+            <div class="info-row"><span class="info-key">Role</span><span>Data Analyst</span></div>
+          </div>
+        </div>
+        <div class="bars">
+          <h3>Technical Proficiency</h3>
+          <div class="bar">
+            <div class="bar-top"><span>Python</span><span>82%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:82%"></div></div>
+          </div>
+          <div class="bar">
+            <div class="bar-top"><span>Data Analysis</span><span>75%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:75%"></div></div>
+          </div>
+          <div class="bar">
+            <div class="bar-top"><span>Pandas / NumPy</span><span>70%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:70%"></div></div>
+          </div>
+          <div class="bar">
+            <div class="bar-top"><span>Data Visualization</span><span>65%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:65%"></div></div>
+          </div>
+          <div class="bar">
+            <div class="bar-top"><span>Machine Learning (Basics)</span><span>60%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:60%"></div></div>
+          </div>
+          <div class="bar">
+            <div class="bar-top"><span>SQL</span><span>55%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:55%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" aria-label="Certifications">
+    <div class="container">
+      <h2 class="section-title">Certifications</h2>
+      <div class="grid">
+        <article class="card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+          <div class="card-issuer">Cognitive Class (IBM)</div>
+          <h3 class="card-title" itemprop="name">Python for Data Science</h3>
+          <p class="card-desc" itemprop="description">
+            Comprehensive certification covering Python fundamentals, data structures, NumPy, Pandas, and data manipulation for data science workflows — powered by IBM's Cognitive Class platform.
+          </p>
+        </article>
+        <article class="card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+          <div class="card-issuer">AWS Training &amp; Certification</div>
+          <h3 class="card-title" itemprop="name">Machine Learning Terminology and Process</h3>
+          <p class="card-desc" itemprop="description">
+            Successfully completed the <strong>Machine Learning Terminology and Process</strong> training from AWS Training &amp; Certification. This training strengthened my understanding of key Machine Learning terminology, concepts, and processes, providing a strong foundation for my continued learning in <strong>Machine Learning, Data Science, and Artificial Intelligence</strong>. Looking forward to applying these skills in practical projects.
+          </p>
+        </article>
+        <article class="card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+          <div class="card-issuer">Lloyds Banking Group · Forage</div>
+          <h3 class="card-title" itemprop="name">Data Science Job Simulation</h3>
+          <p class="card-desc" itemprop="description">
+            Industry-level job simulation covering real-world data science challenges in the banking sector — including exploratory data analysis, model building, and business insight generation at Lloyds Banking Group.
+          </p>
+        </article>
+        <article class="card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+          <div class="card-issuer">Deloitte Australia · Forage</div>
+          <h3 class="card-title" itemprop="name">Data Analytics Job Simulation</h3>
+          <p class="card-desc" itemprop="description">
+            Hands-on simulation of Deloitte Australia's data analytics practice — working with real datasets, building dashboards, and delivering data-driven recommendations in a consulting environment.
+          </p>
+        </article>
+        <article class="card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+          <div class="card-issuer">Commonwealth Bank · Forage</div>
+          <h3 class="card-title" itemprop="name">Software Engineering Job Simulation</h3>
+          <p class="card-desc" itemprop="description">
+            Job simulation with Commonwealth Bank, giving practical exposure to software engineering tasks and workflows in a real-world banking environment.
+          </p>
+        </article>
+        <article class="card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+          <div class="card-issuer">BCG · Forage</div>
+          <h3 class="card-title" itemprop="name">Data Science Job Simulation</h3>
+          <p class="card-desc" itemprop="description">
+            Job simulation with Boston Consulting Group (BCG) focused on applying data science to real business problems and presenting data-driven insights.
+          </p>
+        </article>
+        <article class="card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+          <div class="card-issuer">Tata · Forage</div>
+          <h3 class="card-title" itemprop="name">Data Visualisation: Empowering Business with Effective Insights</h3>
+          <p class="card-desc" itemprop="description">
+            Job simulation with Tata centered on data visualisation — turning business data into clear, effective visuals that support decision-making.
+          </p>
+        </article>
+        <article class="card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+          <div class="card-issuer">British Airways · Forage</div>
+          <h3 class="card-title" itemprop="name">Data Science Job Simulation</h3>
+          <p class="card-desc" itemprop="description">
+            Job simulation with British Airways covering data science tasks in the aviation industry, from working with real-world data to drawing actionable conclusions.
+          </p>
+        </article>
+        <article class="card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+          <div class="card-issuer">Power BI</div>
+          <h3 class="card-title" itemprop="name">Power BI Micro Course</h3>
+          <p class="card-desc" itemprop="description">
+            Micro course on Power BI covering the fundamentals of building reports and dashboards for business data analysis and visualization.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="alt" id="skills" aria-label="Skills">
+    <div class="container">
+      <h2 class="section-title">Skills &amp; Tools</h2>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Pandas</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">Matplotlib</span>
+        <span class="tag">Seaborn</span>
+        <span class="tag">Scikit-learn</span>
+        <span class="tag">SQL</span>
+        <span class="tag">Jupyter Notebook</span>
+        <span class="tag">VS Code</span>
+        <span class="tag">Google Colab</span>
+        <span class="tag">Data Visualization</span>
+        <span class="tag">EDA</span>
+        <span class="tag">Statistical Analysis</span>
+        <span class="tag">Git &amp; GitHub</span>
+        <span class="tag">Machine Learning</span>
+        <span class="tag">Data Cleaning</span>
+        <span class="tag">Feature Engineering</span>
+        <span class="tag">MS Excel</span>
+        <span class="tag">Problem Solving</span>
+        <span class="tag">Critical Thinking</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" aria-label="Education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="edu">
+        <div class="edu-item">
+          <div class="edu-year">Completed · October 2026</div>
+          <div class="edu-degree">Data Science</div>
+          <div class="edu-inst">ILS Srinagar — Institute of Learning Sciences, Srinagar, J&amp;K</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-year">Completed</div>
+          <div class="edu-degree">Bachelor of Computer Applications (BCA)</div>
+          <div class="edu-inst">University of Kashmir — Hazratbal, Srinagar, J&amp;K</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-year">Completed</div>
+          <div class="edu-degree">Diploma in Computer Applications, Business Accounting and Multilingual D.T.P</div>
+          <div class="edu-inst">National Institute of Electronics &amp; Information Technology (NIELIT) — Accounting and Computer Science</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="alt contact" id="contact" aria-label="Contact">
+    <div class="container">
+      <h2 class="section-title">Let's Connect</h2>
+      <p>
+        Open to collaborations, learning opportunities, and conversations about data. Whether you're a recruiter, fellow learner, or someone curious about data analytics in Kashmir — I'd love to hear from you.
+      </p>
+      <div class="contact-list">
+        <a href="mailto:peerbilalshah90@gmail.com" class="contact-link" aria-label="Send email to Bilal Ahmad Shah">
+          <span><div class="contact-label">Email</div><div class="contact-val">peerbilalshah90@gmail.com</div></span>
+          <span>→</span>
+        </a>
+        <a href="https://www.linkedin.com/in/peer-bilal-shah-62b924286" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Bilal Ahmad Shah on LinkedIn">
+          <span><div class="contact-label">LinkedIn</div><div class="contact-val">peer-bilal-shah-62b924286</div></span>
+          <span>→</span>
+        </a>
+        <a href="https://github.com/peerbilalshah" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Bilal Ahmad Shah on GitHub">
+          <span><div class="contact-label">GitHub</div><div class="contact-val">github.com/peerbilalshah</div></span>
+          <span>→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Bilal Ahmad Shah · Srinagar, Kashmir</p>
+  </footer>
+
+</body>
+</html>
