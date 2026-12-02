@@ -1,0 +1,4823 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (India Air Quality Monitoring \046 Analysis System)
+/Author (Peer Bilal Shah)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 10
+/Kids [ 4 0 R 14 0 R 21 0 R 25 0 R 29 0 R 33 0 R 37 0 R 41 0 R 45 0 R 49 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.1
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F1-1 8 0 R
+/F2 9 0 R
+/F2-0 10 0 R
+/F2-1 11 0 R
+/F3 12 0 R
+/F4 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 4887
+>>
+stream
+q
+q
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 57.02362 716.8346 cm
+Q
+q
+1 0 0 1 57.02362 658.8346 cm
+q
+BT
+1 0 0 1 0 35 Tm
+132.6407 0 Td
+29 TL
+/F2 23 Tf
+0.090196 0.196078 0.301961 rg
+(INDIA AIR QUALITY) Tj
+T*
+-90.10253 0 Td
+(MONITORING \046 ANALYSIS SYSTEM) Tj
+T*
+-42.53817 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 614.8346 cm
+q
+BT
+1 0 0 1 0 21 Tm
+88.69317 0 Td
+16 TL
+/F1 11 Tf
+0.321569 0.396078 0.458824 rg
+(A Python\055Based Data Collection\054 Cleaning\054 Statistical Analysis) Tj
+T*
+91.7015 0 Td
+(and Visualization Project) Tj
+T*
+-180.3947 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 580.8189 cm
+Q
+q
+1 0 0 1 165.3 577.8189 cm
+q
+2 w
+1 J
+0.094118 0.486275 0.501961 RG
+n
+0 0 m
+264.6756 0 l
+S
+Q
+Q
+q
+1 0 0 1 57.02362 542.8031 cm
+Q
+q
+1 0 0 1 77.95276 372.8031 cm
+q
+0.090196 0.196078 0.301961 rg
+n
+0 170 439.3701 -17 re
+f*
+1 1 1 rg
+n
+0 153 439.3701 -17 re
+f*
+0.952941 0.964706 0.972549 rg
+n
+0 136 439.3701 -17 re
+f*
+1 1 1 rg
+n
+0 119 439.3701 -17 re
+f*
+0.952941 0.964706 0.972549 rg
+n
+0 102 439.3701 -17 re
+f*
+1 1 1 rg
+n
+0 85 439.3701 -17 re
+f*
+0.952941 0.964706 0.972549 rg
+n
+0 68 439.3701 -17 re
+f*
+1 1 1 rg
+n
+0 51 439.3701 -17 re
+f*
+0.952941 0.964706 0.972549 rg
+n
+0 34 439.3701 -17 re
+f*
+1 1 1 rg
+n
+0 17 439.3701 -17 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 5 157 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F2 7.5 Tf
+9 TL
+(Cover detail) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 146.7323 157 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F2 7.5 Tf
+9 TL
+(Information) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 5 140 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 146.7323 140 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 5 123 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 146.7323 123 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 5 106 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 146.7323 106 cm
+q
+0.141176 0.215686 0.27451 rg
+BT
+1 0 0 1 0 1.7 Tm
+/F1 7.3 Tf
+9 TL
+(1 January 2015 \226 1 July 2020) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 146.7323 89 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 146.7323 72 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 146.7323 55 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 146.7323 38 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 146.7323 21 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 0 0 1 146.7323 4 cm
+q
+0.141176 0.215686 0.27451 rg
+Q
+Q
+q
+1 J
+1 j
+0.835294 0.870588 0.898039 RG
+0.35 w
+n
+0 170 m
+439.3701 170 l
+S
+n
+0 0 m
+439.3701 0 l
+S
+n
+0 0 m
+0 170 l
+S
+n
+439.3701 0 m
+439.3701 170 l
+S
+n
+0 153 m
+439.3701 153 l
+S
+n
+0 136 m
+439.3701 136 l
+S
+n
+0 119 m
+439.3701 119 l
+S
+n
+0 102 m
+439.3701 102 l
+S
+n
+0 85 m
+439.3701 85 l
+S
+n
+0 68 m
+439.3701 68 l
+S
+n
+0 51 m
+439.3701 51 l
+S
+n
+0 34 m
+439.3701 34 l
+S
+n
+0 17 m
+439.3701 17 l
+S
+n
+141.7323 0 m
+141.7323 170 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 330.2835 cm
+Q
+q
+1 0 0 1 57.02362 314.2835 cm
+q
+0.321569 0.396078 0.458824 rg
+BT
+1 0 0 1 0 5 Tm
+/F1 11 Tf
+16 TL
+14.69617 0 Td
+(Submitted in partial fulfilment of the requirements for the award of the undergraduate degree\056) Tj
+T*
+-14.69617 0 Td
+ET
+Q
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+77 369.8898 442 160 re
+f*
+1 1 1 rg
+n
+78 508.8898 439 17 re
+f*
+0.141176 0.215686 0.27451 rg
+BT
+/F1-0 7.3 Tf
+8.76 TL
+ET
+BT
+1 0 0 1 83 513.6898 Tm
+(Programming Language) Tj
+T*
+ET
+BT
+/F1-0 7.3 Tf
+8.76 TL
+ET
+BT
+1 0 0 1 225 513.6898 Tm
+(Python) Tj
+T*
+ET
+0.952941 0.964706 0.972549 rg
+n
+78 491.8898 439 17 re
+f*
+0.141176 0.215686 0.27451 rg
+BT
+/F1-0 7.3 Tf
+8.76 TL
+ET
+BT
+1 0 0 1 83 496.6898 Tm
+(Dataset Period) Tj
+T*
+ET
+BT
+/F1-0 7.3 Tf
+8.76 TL
+ET
+BT
+1 0 0 1 225 496.6898 Tm
+(1 January 2015 \226 1 July 2020) Tj
+T*
+ET
+1 1 1 rg
+n
+78 474.8898 439 17 re
+f*
+0.141176 0.215686 0.27451 rg
+BT
+/F1-0 7.3 Tf
+8.76 TL
+ET
+BT
+1 0 0 1 83 479.6898 Tm
+(Dataset Size) Tj
+T*
+ET
+BT
+/F1-0 7.3 Tf
+8.76 TL
+ET
+BT
+1 0 0 1 225 479.6898 Tm
+(29\054531 records across 26 cities) Tj
+T*
+ET
+0.952941 0.964706 0.972549 rg
+n
+78 457.8898 439 17 re
+f*
+0.141176 0.215686 0.27451 rg
+BT
+/F1-0 7.3 Tf
+8.76 TL
+ET
+BT
+1 0 0 1 83 462.6898 Tm
+(Student Name) Tj
+T*
+ET
+BT
+/F2-0 7.3 Tf
+8.76 TL
+ET
+BT
+1 0 0 1 225 462.6898 Tm
+(Peer Bilal Shah\054 Data Analyst Student) Tj
+T*
+ET
+0.835294 0.870588 0.898039 RG
+0.35 w
+n
+78 525.8898 m
+517 525.8898 l
+S
+n
+78 508.8898 m
+517 508.8898 l
+S
+n
+78 491.8898 m
+517 491.8898 l
+S
+n
+78 474.8898 m
+517 474.8898 l
+S
+n
+78 457.8898 m
+517 457.8898 l
+S
+n
+78 525.8898 m
+78 457.8898 l
+S
+n
+517 525.8898 m
+517 457.8898 l
+S
+n
+220 525.8898 m
+220 457.8898 l
+S
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+q
+0.35 0.35 0.35 rg
+/gRLs0 gs
+BT
+/F2-1 62 Tf
+74.4 TL
+ET
+0.707107 0.707107 -0.707107 0.707107 297.6378 420.9449 cm
+BT
+1 0 0 1 -225.711 -20 Tm
+(Peer Bilal Shah) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.1
+>>
+>>
+/XObject <<
+/FormXob.02c32b9c7073d794bc0dc5fd04627c08 16 0 R
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 18 0 R
+/F1-1 19 0 R
+/F2 9 0 R
+/F2-0 20 0 R
+/F3 12 0 R
+/F4 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 3747
+>>
+stream
+q
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 51.02362 31.1811 Tm (India Air Quality Monitoring & Analysis System) Tj T* ET
+BT 1 0 0 1 520.4845 31.1811 Tm (Page 2) Tj T* ET
+.835294 .870588 .898039 RG
+n 51.02362 42.51969 m 544.252 42.51969 l S
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (DECLARATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 712.7008 cm
+q
+BT 1 0 0 1 0 41.2 Tm 12.5 TL /F1 8.8 Tf .141176 .215686 .27451 rg (I hereby declare that the project titled ) Tj /F2 8.8 Tf (India Air Quality Monitoring & Analysis System) Tj /F1 8.8 Tf ( is my academic work carried out) Tj T* (using Python for data inspection, cleaning, statistical analysis and visualization. The findings presented are based on the) Tj T* (dataset and analysis outputs generated during this project. External datasets and software documentation are) Tj T* (acknowledged in the references.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 694.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (Student Signature: ____________________________ Date: ______________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 666.2008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (ACKNOWLEDGEMENT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 635.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL (I express my gratitude to my project guide and department for their guidance and support. I also acknowledge the) Tj T* (maintainers of the publicly available India air-quality dataset and the developers of the Python libraries used in this project.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 607.2008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (ABSTRACT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 476.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 116.2 Tm /F1 8.8 Tf 12.5 TL (This project presents a Python-based analysis of historical air-quality observations from 26 Indian cities between 1 January) Tj T* (2015 and 1 July 2020. The dataset contains 29,531 daily city-level records and pollutant measurements including PM2.5,) Tj T* (PM10, nitrogen oxides, carbon monoxide, sulphur dioxide and ozone, together with AQI values and AQI categories. The) Tj T* (work covers data inspection, missing-value treatment, exploratory data analysis, city and time comparisons, descriptive) Tj T* (statistics, extreme-value investigation, pollutant correlation and visualization. No machine learning, artificial intelligence,) Tj T* (prediction model or forecasting method was used. The cleaned dataset produced an overall mean AQI of 165.37.) Tj T* (Ahmedabad had the highest city-level average AQI \(429.40\), while Aizawl had the lowest \(34.56\). Carbon monoxide) Tj T* (showed the strongest positive Pearson correlation with AQI among the pollutant columns \(r = 0.682\). There were 543) Tj T* (records with AQI above 500, of which 412 belonged to Ahmedabad. Findings are descriptive and should be interpreted with) Tj T* (the missing-value treatment, uneven city coverage and partial 2020 period in mind.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 460.2008 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.5 Tf 10 TL (Keywords: AQI, India, Python, Pandas, data cleaning, exploratory data analysis, correlation, visualization.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+34 0 0 31.38095 200 690.8898 cm
+/FormXob.02c32b9c7073d794bc0dc5fd04627c08 Do
+Q
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+q
+0.35 0.35 0.35 rg
+/gRLs0 gs
+BT
+/F2-0 62 Tf
+74.4 TL
+ET
+0.707107 0.707107 -0.707107 0.707107 297.6378 420.9449 cm
+BT
+1 0 0 1 -225.711 -20 Tm
+(Peer Bilal Shah) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+16 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 659
+/SMask 17 0 R
+/Subtype /Image
+/Type /XObject
+/Width 714
+/Length 1747
+>>
+stream
+Gb"0<0b"*_$j30;+tBksc[".P+^J&I<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<E3%!<RpO?ge9Hl~>
+endstream
+endobj
+17 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceGray
+/Decode [ 0 1 ]
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 659
+/Subtype /Image
+/Type /XObject
+/Width 714
+/Length 20716
+>>
+stream
+Gb"/lbLu5)Ckei%8tcrVaI^-[dRBHS+XMAq77tXAEoq+.#b*p.UN^^Lo6Y:!i3OuMQeUo*:tf*J7scBb,q/*I030sa(I?,2g&&dh8%TuO=X\JaXJ6dKKH/Kf-eQg!#sp\-lM,g87f+G:aY6&IoKkMZRLuhR=Z@G'ORI(o>Cqrk@YK1gU\tgY1qZs!)=RrFA7:0C=gE!%/?<9K9GUA-1YQ'7*po48UuLJOM]1uG+Je&Z(4*>XJrkPM>NjHUje9':;Z5@s#rk*%Te*R7;<j5&/g9:o/L8=8<G68icG^>KAsF`LIM=PUER)N71hIIOs!2^C6B?:<$Z\-tZM]'rgqo"n-jt?6[7L,f+M#HOP@T/0>bq:5OC37W,al>_7&9`b>Tuc%Dh&HLrt=`DS^/b\]X8?7+jZ"827EiSJgaOr)4#(!(847-j:+_r!f:H#%UlH%7EW@H%`p)hJ:"Q*8s\#Ahgiqdl-]Kp@!O&j3;"*I=YGtCKO35Lp+)+6"V,#i%pjgrFe&F>'dC.aDK-%2as,s5j%srlrhWcQgDSmM)a2n6TddL`7se0.35(C[N,)p#B:I<:PiGj\^SF!G2k_CnX044mh[.Hgc^f_333C]*h5S5r,@qbc?'b/0+U_'pY:/.e;;YBi+aLFRFWb&gE>D,k[!+hU:o@[^dYjoJ?h"BSY&W80#ZhGVhO)Wgjbi6%!4cbZUEKIf2b*UtUrjM7RN^>lap[&K$RF?aU*5r8:Xroc$Q%it+k`@!=@pALV3=riOYQjCHC"bG9=/P*q^5>HFm`pUl9^-/,,qjhm@[8f'Xu;"D^n,+Z6NRaJ`KFrjC5JP[D?q*cT=`qI:[uj6GNuu[BeiujFP%1MYh]Wr`rpHWmT,Aa'gD9OuuC;Hl6>KGf=GMo7eq5Ve(G?._qE_7Q]'#J'^^"h([PKTapQi45-#JO?qb[SNr[IGU<2TY2?)4m2'l9fo5W$W.=\p*d(#qcY'lN?D>UDHWc>OV@igp(U?;H4^]Xup8&X;ct=ES:nYO9?M.7p7X$J6:mM9JCB=#q1YS7?cj-8WD6cEIG2RLENHV0B('eFDfI!TgQ%7QIBO=q0-C%qpPbcG<@VO\ab$(Rp'V,<9P=RpHafP&e=;rdd*=F6^Yse]gSP7,+no\UcPJ3/ur.p5(.\#TjPUaiiW[F\:J8\(e`fI(fV"394"`BO'\FTcK[rLruAV*nYp.+ON^'Ln/[FIR21akQt4K86RMt+L'@iZ9S!F`"IJ.Djs$!tc5o8@gH/[J/2*C+A:61O/b5(5bN-^ET""Q!gH3[eOf\.>ib)Al!J:Fa+T/X_L.!3d,:KCZ9f9EPZZ3960MD++3="Qu89:?/;]3lYoC,13*LECfMT4$Q!PD6d7XmNreBO[5UbD3VZl:(Oke[McL5TKL-9!/eO`X+]7CGBQ6\2S,im_ANZ0DCsX5iB43uKsingNVQ-CeZXsQ=5:mu]r0Rd+B,deN$Ns;q@!n=^=>aZKacZcH,>WG.b5glq8J2AQi:#Djr<o#d=*\]P$a^sj*,0b=PXAhMtSsVQ!9)?$rCuV@#9O,'^H6V;J`8CGR1Ra/j6\f([Mo4[!4!t8,=SY!gMIo<q7K:U$s\nV7r)k$&P`fa-hZo:okUcDs%6%q)ntl8q(b(J<G%B1O+&<V57l#S!*;<:_31o8-<t'C2!ppAr^!6B+f7b`ArL_g!nB-ht>n`#rY`jZdWDmj961;'GGKITka8R.RElh1qu,?ZS[Y,pd$"U3_(A>*7AD,jN3W^I3P<UHR&)\DRr%=[U8Zp0duX]"NoulQnfA9E*J[:c<[>Q5I8_7D[XeQWNZn0Z>"/k``EK;Dpje7ht[6mBj08[1+;a^KU^=e@2GSIe_JfAP6.h!,q,Aqcs`rb0mkEgDCuE*ZrVeLaT2:i_:k,>R<;,Ro#^+(=T(-:@o,WN(#M;!d^L+XSIgMC/?C;n_8]ggb3,MV@eGX>ojPE/_SM4XUjGE2r>)G^KCe;Z?(RYZU_<f[B[fPo80=%sNW`<362=3)hWf3Xjci'!?*p3pU_A!'P"d$VF6\D&0@2U7dQQP#crm60aZ4u/QX?D>lrdr8"eN-:W77@6@.K49B>4Tccr[669rOJ*0%sQZJ^eOk\gJHtH:mk93GD<%nr#MLH@Z1j<'R-qcAOTE?beWa:JNS<oR!k^JjQ$mBD2BQ^R4SP-\7ucD&7+;%Ea-K+mXMgU%`C?D^Gq93!;J;$V<!H6MK4ehTQn&^&13gZ9AS<OHNI;eibVRj(/np4mS:3@Un<i>>6$#r?34S0BRKaR(r\)A\&eO2(3gtO3!YXcG;1\:E,P_$MB'*itiPu@@]5l:o='-6N.at"9]jtg%;@3RGM=)l,>(gW8qZF1<D1gH=99i-h)XMl>G?!_+Y!B_[3.U18R)^,F(CW66CXUOJE[?T_!M7#kJ73(l$WK^[EXK#2MQ:"sp'DbmND,6ILef)0>rm@t(_K@/Qm7'U89(hZS[22\<Yg=7N8A1*5RLH8.R8Q&Om@o`u'p-n8Ur0;caL%Q,s49f;.Pq8Ibc2h`'cPs"<KW=N6)b'LF-Je.&s1YdW)^3k^N`'3Pp-Ti9MjG=tCds%Co]G-qg_j/G.3]@LKdYlSY9[Gr<LWLm.6huERm?lf4\k7tQ@H'R[?n-&s.u3V%"sqUn]eDXbO;[.GfRMNAeN(PF1kh+_rAqjOi4pFWS^YX:iS,6NnU:Sre).D`'>LE3cS+p([ser(n.b\<%OKI!5nA.<c]%S_(I97UYB[8Q,0nOck0.c!?LC!4jQhjc]8o!](+%<)8k^kPO<It\r.kDsU8R5qjJO'b$\?DQ-G+*l!o/Cnb5OM*aV-=2F12eHd6@LKIRlpp!D4D]8Y8#X=M6&G7(G+)26*jE8)Itj5pr3Em1$qY08?seY@2]&IoD2lP^KM/6ABlYnTo`LFs\N-._hA;9Y3J]8BGeH!:`aEq&s\LBQ"H(j=Epk$k4M5VfLruo$$o`--\C&T3ifojHjs?rc9nPk8+MD4[%Mm++lDb-Y8r]1YUFcd,2ATlD)fnHF,n$L4tW%qGNnZaYW)r3%C<CmedoHTL,Kf)E1mP9`._Z]?fftoc]YiMuUGn5hfnXY:j;ES*Qb3gj!mOnNR#f,VE'=!'T&d([0YDCAe1Bh-=UG%m\]K?!,6q[&\,,a(D\;!8<[4rV823N>H"Pld;lL+YVdqmEPpLq8/)6kf7YPq,\5mZ6&DtLKRt&5T=U<Zg8L$6$ZH2.I5BQI^(8>lbQP'r!u&Eo%aJFX@GAKA^ZA1BL>C@d2DBgA]m_LNHTCGc%8_IEU,,Xnr(6/*`t9MAMr1;!-EK)\bJd_r1YiN:gVg6l_r3[!iGlB'[pZW?hD<q^lFVa)XSjSc$8L#hRqd24O"&i2t.o6d#=4>BK$OM]h&EVZk]3(IaJo!J]a7'Fe9`B,m'o2Et%n)+j]0&cent7k==f/,2WV1>uSG<._@6ie_ErO:Gk[ld1u[m!QLJs/0h23aLb4!nB[WMap$MG8'N<ok_c!>-st,<>q#R\q@mfgJdWuPZ=^^2?9^P=#n>F+ouR82]FOX3qVXkIEnUWQF9gu^&,ls1*jR(iB!85P5gGe[k"$Q[)%6gs\e2s4nHLPj:uZ's0@78lC8'6,)O+rb[XeBR'`bCtoq\[VQ#&>39gI<q^4iuuq44nB!gPuO!4Y/j>0+j^cVmCQ`kfZ0n]l3e;RGFj*BHOXMluhREK7ZGCUBQ2FRh;[m:%E#ea<n_4"'hm=8Wq5lRR7\Bk=(^h9_8@%-2P6[%Rng%$Fui`R<UpD[Ddd^-D]V]NQkA-T(d)h/HndooZEHT1PPUb'e0Bi"i%Eg;COm4e75M3DlRM!eFG.:Fp'6kYmJ"XF:haqg5t"2Td[V3@D%aDB9qVW(6a\"i\/E.D4cr!82Db=7b,uq8G>G?Lt"p7f3"XrLf4d:r+LJZ]EG+$eRAbQ0]<C9U-ug13C#tgiJ#npaX`/ni'rLIPD>pMd1'_NqW';le=)0@u'd`l`L31k(_q5is>>5K)_?R=rAfh_$T8@Vt5=Zr7f9#UF!Yl879q[M3Oq&QH$C@lj,V)J_ktFP$`=No%c+hNV?.[iqUOG"^`)l^DI72H\SEEo?>0*^oQ0TR@LuGBN0NC(B\(n0W]ca]c-;%)s!?g>'/O&4+a%sP$\WNPO]rgOSPbf-88[\VqaEM5D,'q@N`m"gb[GRqVLph1NCN'Atgo8$WXkRNq&tDRQ\''j",Ht)Y>m:2\+)s,5K2Kr+Y9U#Z&"kNZ16agFnk>,+:)Qnr&Y*iTM.SkQHVYm,f8C`2C\'"-8*dq8HIqUc_;Mlrs2FmV1l]6'>R`Kotq91]86RBK'9TH.E7n[/!%Sr*h@GQSMV:/0UmA<WXp+%'Y*X8:E9/?cp[O4NXZ[dYb2*Ua).3mQ2Da1m24)KpOPt312&,5_Hd#-*FcClcu#j;b)O5IPDW$p"AqbEN"q2\H)f(?`$;DUuhk3Gu<9JlN:eMEFG#;N.jh<rFP:tnr(XCOV#0g.o^7kQ2G)>gn<gRA_a8K9Z=QR/hO#^s5KtEIj_-"P$a0$>8qgg>E`#hO7r0:jet\LXb`.(cP=PT7`)<K4VD9&_^,$]N-`H/ftUa+Tc4W,r*gqAP+UQ\4*lq_$TJbN*f"4\4t\oIg5o0CaY*jMHOi_oTc5>OVGp*G]e(S+bbafR+Wh>b5f_l`\4HmQcs9pV&kO^72u:cJ?Lj"o"I/g\0()k*g=%GBQ:DptYO]'&E_;Vp@Mh"rj@>Yp<'JEs&,N(p$<l\N9=8'nT.0;+80ki7CWZLn,_Ng'-Pqt=?u9Nl0)<I7_Y8\b)U!MkIW9L^*kC7uYmFJrG@2Qh`?=)o6)g+!N.\i:6.qs3RTmJ'E>MHm*7qG;!AqEb;P%pU=(cd]f2US9ac&@Cq]gaG6HJ-qru<*Pc#L"AMo+-bO!42/EK_7Tb+<.6r"CWceZ"cb*q\^Ec9A3>Pd-CrA(-=9?JlqgrT?_nL7u!>Anr(KHLmu7d=t4:$rBRaja0;$<0'b`i["qJq"Cn'1s+tK,<Dn\GB[,nL-(VjH.=<BR6EeT!0r_8nXrK<bGb75V%_u-%G^kRBC.ME"bSl7mnZBKN+_.]\9*NWNHn3d>\h.<3I$GZ_N\S04A5-$:o*jLgCG+mpDi!e4;3KG=7t36WiaD`>cXD0I9:88RE2<s#R%/P>m0@Aj,cot/<<%Bk$5K:'d$ZD$;mLL-X5jl`>'_E$Z8,i]bY@B^/,492+^UK:?;c#YEHNpgId"Zg)RGcHRtGI*-aTQ0jC,s/cg=&9:KIp^MG5,kJ[5%M,[E?3d@Z+h*6QoZTRYfSdngK1?<ed-fm>i$sF_"WCQ!7p:&Q8f/##O\[kDqmn.AF2$ZjYpO+2HQ!%*ua2@4Eo#^!,$e&%`7]W.p.^%(-q]R)Rp2/^sq&\1mOt-ZHp%PPVdfj;J25Z\G_YP,3^$)?/YqJc3;kk55Wff_HYf#/,[J2)s]rqM';M0JVUAj]k.@H$fWq@jBo)/V2Y1Un(ghSB"Ho\BA+cPLsZ1CuR_NP@u,R%bq-;,:UOde!$ZaS:a!9G#s:72PF20H?kQWCDr"%YH&[WQ64Vb=*'h;jJ@IjXUQlQSCE.?(B,dFPB6Fgfc+*O6&jaEQBeR\[mU64,O%-"YE@\H=!V'AY+7inhp^V6%?h;YO0H&qg]TAb(iZdBX*/#^)jtO/lMK_AT61ep9sFIC4CY<B_ra(NM!4I8%q\Wt^lZdXdQs#*8SXi]\Da-u/c$!Bm;ult0#/mGUp7aYi00QA%t)\9K[=/RJ13@VBQ"r8QaEGtA5_].i=^;I%T4LZ#*a41qYD=b$7-B+Fe)DN!,+*E?HXf77esf.1R.P!b)sc;6@L/Z,J]!mgHZakq#X<T)2SYmH&gX/4l%+kLU5T&jaJ#$W$c.lSk47@?3.-Y*C-\!>GR*M<]d<:\YM_K$J:YP?EnmN)BI>N9(BCOIPU&lXrCnN:a:(TPuu`<[D>TrD@C.B\i\(a7r&juTWr#A04B:Pd5flt`Q(L,Ps.Sb[V<jpoG_KW9L[KkqJW.`N:q^G/%)IZ@tqkf'>oYNm`,hK3e;FL#fQ%&Xo=bT!-L'@(e@&a8#5@TXe;7Q-N:5%'S,+)<IckBTAHdnk&QB&2;]W)KbMqj1\;b`^R-8nNc^jX%Y*!3;Rf(.sk**MX`C\UnoC.*b4%'::4e[W\@'mIf%c'MOdlo0T>%U6a+1K]h<3_/"%^#h<:-)5KZnb32E.5%i:Ygc6%k<csU3#UAEnG/nFb^p7T.O=KQI92Nc\76Ye\740TdKT%`iV%BGq'lE:q7K=I0rEo*ZocZ8eIaXKrQ!8c;-IrK1b.<m'B*#ADG$bB+9VsGR%2*j5MbmTVZ`RqOZ4CQ)A(pJJ+<onbQ]g))Rn[I[i<sqiIkc(nNaOq53A'a"nhd[F2TmPJj\E!3RgN6RP@5UFR_$#rcX,B.doOp[d=\;tFNT0S3bPQh3T`)-[M`ICaE>3]Pf%rr&X\HF-7B\F...<@_'sHDj'ScO6!25l4([*Sb2sN3L^%tE4Qk>OXBUVI]Fqm@#1&)?rR/#J5^HiKIQuJ+"D.$IqF/P.7<XAIC?jf556Agli&RCd"q?[l+q`1mVR1ji..386QY.KUi0i_VBCcLScQUq,&`BH!YDUso!@JFHah!)Id=Agu,60@2R--%2ZTi%Y)'Eg.jfmUK"Y%FL?W@8rUB.?+@![fWfDfC9"h(Po(C-2-MKfqN6ZuT%cfH4G!+IR1H01Fh-CQ?epS/'$+'`4b/m&:+HfL_[?b-cgI-eaSWiM2-PeQA\QN01I1Cg<Lp<Ekbn9\Z\M/!Op#bI%9.!hf^:LVBaMFKG;$o4^F/J?uL+=K&A`Cq^04OMAdB4ba-C+#Gq1FIgoHXmsBA(b[6ILg&i,-^59,eo-;p0u&#$Pi^Yb8fA-'fqjY`4?J!OZt(GOo>.%hZ??r'HJ2&ALlW6d,/s'R]d4f6@9413<V:??W.!S>a9]DNTpH$_(Ho[qt\3)_+tiK,B+rW7n7pm@#g%RJ3kH3ZCbJtV&7<-NWDkM;NEu4[Wk%o@L=.$+X/?3q1\(ti=Y!QPXT@'+LC-MSPEAl6o'=VThKT:+"tBr.O[r=EQ%gcMaM`Ie:@ZlYZ#*Ck7Mdil>e99NXd*3:UGtED5O#b`oL5Fdhc.&HCRK!:p0gjXI@4)p\TIN2JG[-r>qDk(dHq'?3F&,RU=9]'o*5^dq&1mjKFG/$^jc>%8q4G:gUB,P?l.9B:7/m!0gdXlS>uP5hDh]bS,#A("M7`9qfb@`!#1XQ1oj&r'HD:k)8n<;G+"Jr_:JJ1"h%e8-elpnW$1a.M<DZitcrq!F'u@*.Bu_52!Po`id$/NH(@<j584a_`O&F$XM%*.O^M0DQ`U5SS3>V1G<.Yo4lj[P<H)gR180aH)J^)0P]Ak$EDU/Fs9qU/%r_W`Jo''"Zl;u12t#te]Wlp)jC#&2RI8\_8**\e;U0?mco8h`Lpjb%;Xp0IXsD!$O#C81@[l2$$hg;h[QKO_2AR:!DJec6p1Lt(OF%Hdm(FY(\("Lh^lsWigj);cUGXB*:s>W`?a()0-J$VUO@FG9u5jS3sB3BBCXT$s6dp["XgU"U!H0C1c&6DMuD0HrJSKcd?7k(LNsQ?dD-&'HVj9C6KE[%6RWe9F^Q<>2m]=sh_T*Z`r[>uq9ihVj>-()hcIL@`&n.9#KuWt7J^W)o]#J:ml?'6qd%cjbnmS'0@"e7kYQ;U.<;s9*T7@i)qE?L30\LUHop[;^$(TL!K"d%neiSmL5'h'?%=DX#(<q,=.C1Li_qn6PJEWD4+\(8EO%h>..b!>L]u\Pn!Q0TljKaNg8>bO;fI\WO&*9rdc=W^K("SF%dYLS3#_BG:[$D0>>(!<LV>d:-"=]We9&8VhdeFX8/+W-:gkj9!9a4re&CCP-rXu66PTM4@7`UpR3n;cUFG<Ek.ulgFiDZ@o'i!S0Yj\*D?nlQ'AX$Y,=h!PDJD?-:)'2`+[0FaRXC$<bM(ato?E&cmF>.W^j&No_i7He*1V&cbeL!?Yhf\tZ\R`'+MDICl+iD&F&b``R;Th7A-"<&nTMGVAC.fDf3X916Ttkd*UfOPj9Z'=%oE,<KFE4*'ZUs][k-rCPnl/'IX?2F")CLNE>a1@cOqOjH!LrF?YJn@k/LD$B(57pb[4L-PHpfeZrD)"'\q\0(Oa,%d:)X*SF!CNR<,j]Fn[KNYGdso@3h!]Yo8@XH`0?RAEq#GpfnX-BS.B`n-SkX(Kc;El`ZtOBlSTK<GK*nP,@0Imik2),/MM<3*dEo&@H^C06`J?CF&919>1[I5J>Fgm"0[IN38\4j#nVc(TP:8g7X>N[,3Y;@Ie9ok#2Fi:Wi[rM!e^Fd)]DO(f>=fcOGD>V'dW,A+G9Cm.]pL@+eJaBk>g@BT)CWB:9b;jHBgjNW_s4`afVVBPI&HI&jNA?8Pk)8N9pjTj(X@PP$%jQ&1a9%a!%9Bh<ecN_d`6HI5@,#ra1eB3JJD?.#ouXAs23k/UA+\/rc+VRUC(`3c`Xf!sUg\dj<;F.suCGkb[1m;jLK)NU\1fe1[?FqS+tH<(4u3IXt]q*\M'?fH_4c&D]0(<VPbUaLMj2YSRmC1*IlC96K-ZZ$J=(Z-U2ArC1Iffh=s^\\=.3A?%>\VC)s8UojI:W6Y7gd]EUX!3La;dGi;'(,q;mVGc2FA-j+p"l!!?`I*sG9sk'AQdocj:Mo'nmkZ801&PHF@rs/\BC_khPo44ahWF`h=8tfai<-68gY2Jl3dn<r2t,.GkoM$;J"TcajF%+amX`>^e-M10"6S%E^7_MX#jXf4Qi-'MDEbOg[<cd'.&8@g2BOFq4ikLc)YCO12HR<(fGDR9a#pFS6aW,]O+Q\?d6lXYD&-JUt*)(H9I\V%PC02Gh`CKrHUspW9!lLm*0::5?7F'c<a*IL(AT`[X(sZiZ`D8kQ?t<UZKDlU9i,>UV:J#(dsUM>:;Mo9pNAP=`$A&,hrXaWSLKnJc*0sa'Z4m%,p-0E"/*!icR\[e2cYd0F@K)N*"TD4u2qG*%C162di_,8iH>o-^9WI+J!'RpY41i5'i@:$C[_4-snK)NXX#=P\`YMl=f@Vqser:j8)`/]?:=*/g2t([6b7mm%3SiG$D%^cND?&!V4uhfp=s/;jCKX06X2)_LY(r5j^n;Ebn:LYN5I-\/2?Z_Lg)Ej8*:&du-@<YLU?)9c$@GRjpoY=kC*pCh6+Ce&ji\:TgMh"ngk2c-NUnqhhL7"aet&3-UEO<ApA=kp^IkJ\`!o?$loMH&;C#6PNkj5=NaL$rc]ub)Y.^4[!(V[NATeZT\0''?W!M(GTl@(8V/jW6`u`]f1M>nu6Ic;,uA$03<eoN8:>7f20Rcj[E)X1r2<=<88lJ_]D^r]7X?62ZVg*7bF445$<=a2g*1]KT>oS3>K"k$G#jq!#-H;Qn@F&i;2N"0`l5drmVi+X;-T<)tj/0EP+)[PaiRdE,S2ci.DhrcP1PiAGP>9[@g2FS8p+)7Okrhf<8m7]5h7R3-F`lfD[3VoDE$reN\0*GK-Vl==)SdH719WYs7["XEMSuNA3I%loc33YaP?]TeJ<W3RsPsio'DPNN0F;P#M+94G8;^#*W!(+@tV/4eci%euWfhW6`u_]IO4G?%&\5s/K!*[b)Ig@<4j`W/M>nJPSSIl?'_49LjLYS;JOK#[qK%KUnlI%NnBh3N[6,)$PsB0VSElgC!peBP8\\fC?U#6mQ'&%*FRQ>"B-f0tb=KS0\X"\b3g0(YU(PrRIi3:En6q;pf.Plr!T%X%t`uOeUn,-qZsWkF7?5U7+YR[(("m`^X%hUe\A_d.&IYp]6cTSq\[N84J$*b:hlClVq^0R`Jtip*Mr9^e.YLa7gtXIbSVcUSGPe>e.SeV&'jU/fDXV7l6EhY&UjHf",Gk2j.@7/\6_ER+UY#Laf]&7t%s84aQ*s)QB;gfL=2#4[%UpW`=._i'd(S=0#?#G,dhrL&D?q0/ZAB,H=(!3YE*j.kXja:oqf#.`7m7W=-mNga$('`3Ru6aom0:V;@B"k"N7^4P4MYS\EDpY>fhQeS.Km%iJu72,s7#-O97rbq8S*ha"*)?:N#7n#o&`3YE$hlR=jc"to1NU:_I,fQa6rH^,\GA[g^F4&?.59StGIACPh3r5.mp,N&7K!6ldcFemn-;aPl=,/52M^\cgOShJulK'Ob!JXFPNIBre1p`5.$QDpB'\0kkP"n!F0np3NtDckkaJO:ebGRZ?6bbUqRM]'IlPYX/096R!:p*_NMff:l;"sOMIk&(cHfF>-aZGCt@`Feq);rrr!(V5p'X=6-[`ME,M]N-'Ib2&u3NaXs3"EUgY:1QJXcC)qmjdg7:`3KhL]eU(^WmVBR@m6H&CiJY`p86Cgh4u#_/j^qL??WtV&'ZA":-<h^2V]"XSeY(<nlUKc=3C'CEpC8"E?VHNPTAWl-@!>RPpJ.APAd!+ettNpDhP.RAG19:6,AF9QH",iYf\+M8U9t\+3YB?T9AN/&=RU=I(&qS,[@i*.s<!c38HgI2^\N#LCX5u[>3T,dAKo!ln88l56!sUNcKYtX>TF=WDIJ8<bnsPl:i_EOIU<>\9kAc\76@oU?QZsoc6,3XQVbq:<fmTclKRXO*H$ZbrKE9<3bDqK&igG/(6.32k/X86tK090hPUd?UI3i!\:olA.!-f4d=c+EXd/7_%bZ4dT\'p^t%%G8BCf`8X`TadlpiVe>.p\#W8bd!`RDI25;?j2sC.%G]BFd!!Fb]pX2'>A`'J@%XTZc+CmIX'j<k<0'/@%N&k^)%ASlWKlFHURFArMEMjcJI6lCC3[=SEk:7$caNM6%+6W6\kc*ZHTHa+)]in&hXu.ZbQWV+k'jR:pif)1U1Cj7fi&8roq`:Ts\G_;^i&J3?92XPC>TYc8`J<Qph<LiYOT?'Dkn>KEL$"Z$JQF):U`'a2ES<]#^A.+#+h"]dZQj;8.W.[6YGYpVB>0OF=DiI=JtqI%gi7nkA*pF2_b/<U"1O`5SWihK*e#`"3<JW9Rs*2kB4DGsIDR;P3cs^,=1rp)#$'`80'$DVBI9\_lIs\sqA*&Hn:%&[!52U2b&tlI=^`IGAo>'08Jp(gUYuL"%h5d6#(lFCa2lU9eVoMJl_"c4T+:6(S<W]LeSrk4Ul1$_Z65lP^Irc,?WP>:7XZdE'e^^8C;g%OFPI`&r_YId\$OoIq&q@fp>3FYrL]uBd)mYYDr\!V]]>2[amV4&J%T@(qV[HOHs?+g%BQH6lk26ApT1)FrsA]hBi'hZ;-n4leTR1T0t:_E?Wg/]*8S6+Ns`*b58R9Cc'$10HI'?N2?.#]1X/Kb[k28@LQ58Wf,E[4`b&J%EM-ij>_;X0C6;l-GA!q/j2#0d?ruAJ@s_08H&KBHRK]jk52PDKZ_/TZhKR61)P<NShnG8K,jCB-Woo@m#FUb#Hf/LhmS_SO12F<9Zqo$E4qq]AlbMif)H*>YX+b)ab,@e_]icb(e7cMtX6,E#"Z_cGbaNic_D&2R."@lfm5fR3^!CdZhEaB8=h<S0ipE1o7<YFEG>H?.]jn`CF`ncf#@5tJPuLXb;#V"FSGt+A>1<oK9biqXCR/fP:<7C+_LS@3;F+='U?&\*-Z[H$0.]8nd\(OYFl/%<*sUi6Mg1JTs2X@\IitujSu^cGSVEKFb^8[@DlWAB"iQR/gl@P?Jmhl(E/::@eu.6C$d'Q(,#XEe/9fb3pTeQOrG"N#R;Lf">a7@)Y6H`;'io?QYBX'H&6Nbq[26s,3-6o+P<W)hk.Beq06A3,3Fl7P*uEKWDA%c68qh6t/lEeZ++DC:U(k:$O9jV<"k(ul:s!:cTU^K'gTL]:Y;o/YmY.P(/5!`?<@otb:E^Df2`WR10D$/Nhhh`TLF%JG:4,*ub]7]"5(8YkB9Wal]L4Aes%\Qok5`uH^!K[!p=Zu`amS@=+ClaHc$4`A1J18g*Q&fZ%@q=(e>I--qH1gAQXJ0%V,IM3mq#e(3<jB5L.YcCl\27qn;S^p?e&Y=p$-I1\;H3pL\h=&,=<h8^F8?-j%!Q76iL!(^Gk,>m_lB&X&6>32L!D]6TFYQR\@':"[>,X1OTFNcN_")gfo>ia>$EKBL1!\-=dgTFgcc"p"oc\PI,/L><gNZ])bLuflgZZAdo-Aqla>V.pZ)8$\rR3d#:.LmauVIKoUkW5Iq(`enOXCEdts*9PUZ0Gd_PP[4.n^*Hh\=nA`a-<H90?ME0=YcUTdFP5ir>becCE$J)a6j2JBW@K>AO5!CM26+':KYn=qmrp5MgdKW?am"nt!3Ef6h*pi7G*iNO/47TeM:U$ZpY(+C13_d=I>o8!qi%j#^(YHa^H0h_\n%-Bu`hedOKUcC`;p/TmXZQaH8AWiM8l.^m/P78PmW23-m,#;d)4!j%2cUj8=CgA2p3@r;4.SoK"2NEsR`A"g'j2DM$Ee4R/kK+m"1.TFfi[$1>,CQC^;h_#M!W`Y7)Pq^j:$A1CA7Q9rb/gkWa]_-o%YnMoED*`F6-BD1+mu;X0R[g5:@`orbnC[$U2X2E=B-^"7N@^P'9BB2`dL'gof8+:V9b2K],BN7@rG+AXjIN96Iq/Z@]fh'U3%pY5bb)f/)jUWZIBF0&Q2g+.EtRho:Osp\UrTA2nUJ[nWC]8_M(VGWKR/4aP[']qcd1K<k)eiJYc2kSui.a1fn#@G]aq!$7V;%kt;Be`%dHnIN_hrZ8o+pS?10JdP.7/ZeEf^&$43T_g4X51H?rq9$0,/-7b8m<(VHd>HcJbmu>>,h0H5fR(lH\3E6\ZI^G;,Grh0qL,1OI[Qo'?&fAG12QJNV<R<6Ng"#m2=!6q`eF&>[k:0B13nL*P6t?^$BGY=bd4+aVO'j./;r[fm65qrFNaV[M6CUNL#kZNPIfA1KVu=uiH-kR%d,U9KQHNB$aiSd./TU#4+_f5/Y',a]lKH%dN;4I"Le*j)2W'bL1<F,aeiUsi:cpp/D.YU/%>N&:WUFmQK`Zm_%B[Di'RCQ2nB6fIS`KcrXoPIb6Ln1Albdh@lLPn5@r:I)<`g40FmG8l;uSOf(i,UqT4GoD)t69gmhcA3uhH0AbFbhPNkL.Xqm7i/)BA9LGttm2-\]GgAQ`*jYZFSW(fBMWoRboO#l7@eSgjV2`TA!b3Ur9aY<E_24B>27aZcD)%fDo5_Tug^KTFh[%r!?6Ii<!>:q'r[S2&5)BNlnK(^pAMKGBG,fA9$1+K!Z>5G-qG+Qna)%Rh:Wk2`+X@!^R">sJ4GAo?Wm@Kn_*0e3uVb"?i:ptS?:Vi(em>[!EO\ir(cf>-Z(iC/YN3$P.[9^F=\7X9V>k2S?PR[),_F)2=cg"c9g$,0UO5+[N%DRCfU8d(TcZ)d)NVpT"<O%<6/^l<t2[RVWhr=0(Y4\^p?t#Msj+:ikHP*nOn)P]BI@UK^ChRDki^UVtec!RpkGqmUiBu@dnam43#pY3/m9.7Y;BRTXqs?s7K%T!9pNFl9UNU3rlSO*:S:!++lphLg"8HhMV'9?es1idt<H_QAG#7=b!VQ<:#+Brn[^tBOpP-TW""U15'kO/(aph^^I%RIFCmIbc&n/cZi"+45?LA))k"fB4juXN!FU9+2D_p6sih.#NnrmhV\=X*Xq'`D!L"ts&oq?5!2WtC96gGS].Pq10]CuYC<kGQOUKYCW%LYntr`o1iN`o9Hm^b1kp,oJeE7<;c&[X"c"_o0-^N/I<'mV@fY3,Q?_Z+jg1Yc3:`d>G+rgDp,caou^)db@@!ms%S2[RWV_-0?8W%(!")@@,B[ei>"k;af4<87C5=L*ZiU95HVnGYj(gbMkmiW7k<ldGQoZLNE)GcKu6(RA1F)2:dN%;Wl+Y4mh/>8UeK>`GN/O\Nu`B*n@p/rjAX]dF8@o&K]CmZ7;MeMVNi<bFMR5Ue5Y^Z3)W*2S>%Kop1A@lRX4;=:)[F'85(DSYC0B[I$5[SLL3G6CEa6tY->J1$H:s02UK_$Rf]0[dE.Nh7=h``d8,+nj"FLJY$pqJ8i`TY(ACQCpCBQJ=tI%rRI7EF<WRaXYW_=<+]u-d4_6H5c-CTNR_30UT.^2EM%QPjX7lOeA6/eoK*qki-E28%'17r);/UmHuf,i#M24jPE0?WRM&o,!e64d/NtUflFI96UR-<`WE8bLcV'^jAl,,6LGkYd4$-ZTL`O"$I'i8=K]h3[$7M%7iGcFbV"+*SjMlE8OjUK6`50S:_'l!!W'$*(HSoj'L6drmHqSQB2FP&a8O`ui'iuJQ3C7tjB]b!&_MF?&MmO)kh'u!PDOR.U]KbjRX?SdiFSNnoFB#_e/,^m=O\V<VtU,Wn0)8bX9HY112>#<lYI(*psLm^s0-URN`,!!>r&^fOP]\fYnB+K,^Pi3K,4>i\UcpGQS#X;3i<`(H3\#'0a_15;5^7^@*:\<*Dpir+IVA"-A0<cp.1d&E\Ti$:c<_S#s`6VF,'n[Use#Z(;Z_,>tGiGe+Bo%/'[d@*SDcqmQikmeh)Y\`M=1hX'J-KaV(&=ed;<jE:aiD)c20-4'8pc9J?Dg5W4&9,hOE3h'5-409Ou5d3@I\h*a,6bdSQ/j]b1HEXr5(ZL22L!K2_[,kY>+C^3Ab6K\'<9sf+u\.#"q>1LjclrA!mEcE$0P[T$WpIK*s<n9<I%"DA1YsHq1LSrY7Lnr)VWaUHU[^3K>bOk?8dm#7u[r!O:&$-]+/+A.ceX=ID,so()]E^VNHh<u#+M+BcE6-(ko?7:r,A&R"!86udL[u:B+1%b][9[WcDQu5-s4";Ko;+kt?4NuBYOhni"KtZ%8uOiI[c^8\TWAX(m1,S>R1`a&9a`MlR")*Vo6tekB=oGdie*fVL,%r3EbL[!(Ys+V+4/o9K!IPf!^>!pY9Km(U&)2Q5]ma)aI>$NFjF]OQLt6QJR'i!CKtas)\SCeUFsBlb`I5sKkt0@MER=ccGA7/YBg4?0te3ABN.Fee+'#.#1pP>JB$#iEpObLru'&rm%NH&Sm]-D8:#8<rI9Gt*Z:)Y,D%\`B^lj^mULA5.*N/!i>YO,G#l^7^#C>'hg;193m-O\na8H1Ub2[]UJmP2-P*u0$G4RQL[K3CP)G]Sa*H7J8+-Fg6VYu?f\0qU5@]Z?j3f!H$HatraG-8PK7!*2,92a.fbTN;0;-SK&N9caN]D`tfmZ3@_q_c_!m35PU,&'eS9btPh=$V8JE@o[$D#+lJo]qjKgEa874-&3925'I=QDfHgh,egYmf6tK@Ea+"l>"Mq$mCB,r+DaZp!c59rO"SQSB\t!6R9TP0Xf+h)tspOpgY[bW9,$\M`AMM]C)L9\Spt:*Hce(TBc[W8GgGiu4cT)j=M@jVGQt3ie&l/9IO\LkOGd(PAOm%E\]WYn+$,.9SGOQ,;;XHT^Li4!;4eSY3Pr/B-#.D[tus_#+[Ac6k#MaY)p-LCETljV=(a6gMA5)6QE^EdYLNCn)b!PK>NPVIXaX"tEH'\^Bb_lEE8N*p5VUOp;,$IFq"[VhQ2_E0QcSZg+gQ\p%Dpg+fJ;Lb]/sc3O3]oWVEBd%D?a07Ha;PAiKL)<\(u2nGKqVM\,JgUD`]?p4?;\h0K?<PVW!lP+m+1qs:\3-3iD:.Ei^=r/.30pTd,D3of:gA_V%TIJ3]jIm*F"O8$+YT?h#Egc.+_S!i5oM7,*&3.RJob/7bg9VcRQYhdb9X+6kaC@9!]S(Gj+%ridNB!\rqZl6C0cpnJ._*EPcNMVNO4Gsk':FXDklp:G;_2!7!A`m\PX>Y;FBq_b)BAs0:q)U73Tm/aH>uP'O*p[j.(kY5$Rj[38prVs!d6]LTHt#J9b2*#T1%!+kbM!N#0iqG]3*^,/*b/O'<g.D-K9`Ck5nGQlfRodWT=%EGuJ<']Ylr"KRG.*]r]$j:J(>lYXY-\aWk0K)/Q214-GH$\.TSDGb.<A#?[Z@iW<afHXkUi*g@ntMnMn\Zb6\=fD&gVg/b']]uPNd3SP(bZOSP,!V7]flgX=D)t#k?<U+Ok!Tm@&A+f%,Pdd"t^/1Q,o:T_93Z4Wm09KJo\rZZQNj`[(]"Ug6N^tf5SjK9#K:gYiVNO1%FK>65kt]rah=%H%:AOCu++se.l6JD*iIRn0CH]W(2F'WFX\I@-n==E]M+K@DB&YopJTsog.u1!6n#^m.!D580:"?(a:^6VmE$lH$ZF;@^D=(Sp?7`;a>(<meKJq<1;Jg^bjfMa/E1^N7p'q*8`.@qqB"7Sg4?:m8fZ>IiH3`P+D`_]dU>4;^$JKo0nu$)N<GT6.EaC'd%a$M_E[W>_qk7.OnGfif_#ZMDRpNPKer%MOS?H]\ar7lSipZ>\+eS"ZJJdnBOP8:Rph^N4@er])M.nF$F'795K@>1>'=':PakW2ZcE-*P6.tZto*Z4rUNS[JpRL/XX(f4,IbJgOq?CLGB5ED1[,*u"<#`kJ@ZHnO*bSM/]TeoZk16IPTki4aT]LlT\r1##*J<pNQ/"AJDs*+?g[,<RLLZ$c^"hTJY,cGRl.dE_W5^YQB&f>;betr[O-N_NDWCCtE,.9m>L,Fk]:hlCqk1%N3b/nO5frqKmt@%G-sW\!'e%`l1X_A]j-^`CjJ."+^W1BXB]f"r\=icp1B$K[.m'VC_4?*B=g^/r8PmIo'FM7LOA.7'LP$O6hnGX^pC!&Yltm'_WVQ5?ISGOn^_)98D\"b:\E7c!M&2DkR]H:pcgcpf-E$$J:_AO>bq5<hCZUe^)nJ2$L"(5A]B8ns!edRUCe$`P[1:=kM)(2B'>)qZI+@34',m+O+0(oto..B3h4;SYG-K<f4E.k.>j]f[!j4:p,@/V$.(3HUI0!>]SS]ta?%?u(^'mKPQd.1#H]RIWH:Be1S2N!A%*J:Zd!FJ?0I$0N!Je!8Q%#Img">$X]W#)L2=&L"RlDOU#3:WZ?GA_f,kt>@72o<)1;(6J1ps\TGnH6EE8s+1dcEJkGTkZI4Bndt>c`D'/L^&uq7m:OpMHJj8T?Th6+LIs4SocKS#&^:0Pk4SFX$7#BD\.4(<dY$\$O:9)RS7fob)-p/CK%bcL9!k?OIP*K6"rBT78ot"ZYV5#%dZhA*?]=lltoM2h#E=6>l=D3JXZt!F*m?FuoFjY;PY8j9=hJO?As!D!C=\YX)FD.t;?gdnV:*!#fPhjar[4EN`JM]tXE(gu8?U(:T],55A3]e+-%KncEM^,Yrmsmc<m_"YM3)/:K,A][OtUC`dr(HnV.C'+>4=m]B9rl#9tr.k:A-ml0n&ZokXu,)j\sr/c="n<&AGPUkks=.-XEct@XBZDYmCn,#lFMtX.jPKn\oGTsa-2(F"L7Cu[B:0qc-hE-_p<>"'2bpi17ElDp"47mq[\h&n]P8B@RL@IUYaTpM`d.F?p`!tp^$RiR/nd%1"!UT5Wrq2B>#A$i9j9lFl*ctO+=hcjY>:f'1i.53*rgg%L0-ht3C'B70<RhEs#cLP*/,)C-+YpOr6LkX]-%@q(4]<\3Ho_4Wmm3#rOY$X(f7jGGh)U&!.C`Cg:(;)pHKB$U?6N%WFd\)]P8B^opS5rYa8F_3mg9!IUoIG]`R<gOQfSf7H%E/ciRHHeaf:>IZ\+KI/Uk:s[;5Z49I;EYa>cg[ndc6)StL8*ejZ7U>"+GU/rqh%$gItTjJdb:d?+9q\]'PgHVL%t60hi#9icF?<sOA`C1:g;=&f+lCmR4Q2fW\`aQ,ddTF>#Ue1#A_TD(Ri.BA!$feaK.::JT(l<hdf]S=e@$a!:_=LbtMgFSE<XW+!!#NM8+U(bs#b6"emJ`MDrV.)M`2C5tKA&L%V_QQnbA6+,l<6K;KDH!ge9?pN3&CQ%mRp381YnOQ`H"j%)/[U'.2D>kj$&R=qA3kSAm(C;s;0%A!3G@4V,SqtE*"DnoohFsKhNauEq8;2L>knO1'W0#9*"9E+[pC+aQ)nK/C]?8VR9@4X/++R-W?;4;Fk?K=WIA)4Lb'>0WTuWf+qeBN%,g2#'g*Io+t_:;.t*A>pT;4cU9<t2R:)7a(eETh:K?q),`Xbk&=]Y:%>EFOIB(p?Y7IDh_DYQ+JhAt<1QMu>K<h]AUTj;PieQ^S?>rLh&g.V)\rr9;^uN*U9>`R9T28Pn7jo=SprgS#q\7#<[8K#+!+bsu-K$+sWj4Xg43[4LAm*aIk9G"T##j\$B[aP$E_q_mCio&r1@:*oO0nH,IZ#s2YG.YA!2A:Kg[[AjH6MD%i0BfSC6hMHA2N.AhlR??1,LDS\.j06S)!#UX7:Idj#s'gG!R#'%s3AB7RpQ,B9rfiaoqhR#eoLh%g5rkP9k3;+!)P@E'i-dKe4)K.%iUlZ1'bh?-s^0^IuejpB4jKT)\$0Z7IQMeFRYo-<Qfs6(-MD>d*(X!/1HSN7HTMTd9F@o1)GM<_\1Oj;(1oHLb:CednE7oLe!b.&6LJ7!@,r>HRQp7pI2_n(e<Sn*\]uc!@+K]7O,\$OXcFHrooX+R>W#WkZr6cA,`#$%%7C:_,3l*ajtds6CGblc^e2GDmq1("@WaF2/-*`$OQ,%\B`'*0e-LgdT>a+:2X-B?Ts/!E=o>C?;*^Ke/F,a^>RX$AD_/[lAi>[VAXY%2^uQKX%KOo$WGm65d+LpsP1k6(*(2M^g:LkJ3(EPo*mP?Y'#S*JW@,6$[%+X:*5L3QUP_7R163f`OKEMVeLeoG'PPipI5dW5r<K$Sf=jXsrG!GF@%ib5CS`9M(@2$#.H0r.;kNCF%#A.YU1!`"n15(Mh-Ad)DiWn:Khc09[ZV'3#3\!cfs@SRmL+8kt.0eJ'H><lf:<'8-mWjI>._/4r[XHNGZX=/H;\FbCb14i&$YCVt^6NNt)(=AR(#jtPo\@?(6P8>JX("D&2T2T$=<$f,2399$HgGpDa#T-j";34X8-""1G#Z\664ZLro"3<SaDQ%-)%d'?rj6Za,Oqlo=#?VhjNA1A,!Tu,^J'2lYtiIt4Hh*3P;]<%+1JF=Ud"YHWm%,i=<Dkc;JkT%OA.@oUFk&bu&+bN="p3/'9m442?2g>ho'IO$teZp*QGLMl,r3^S+)eok*Yj2q8-OWhX6072B-\S;n:SWh(p;sUpp:8rp0#0@EB\.1?j^eNB0]3BiX$?\Lpn#XiL=r&ZO7d5EHg3.T(,Y&-,o7jDP:u%`X[[1(ME"2"46NJBn62b3)aqg0n0>J2/s[\GESoKhXL'Ed9t%%'d9co?P[&h\.:4^6Gd&X-q=Wkh5MkR^.(K]OCtp(5%*1@U-e$q>ITThHqlfB4;XI1cR)BEnH5Z:3Y"H]M9%L[M?]=c2heL\TB3QNO^&lGFC&-u4N)R&3=nag+9!67?QIg`)qAIqMXEp?O-!+YZbA4pUQ;>@_-!O5e?'JJS#sVC:iT(gu9"l"^\-6UAqQ]h5'M:9s9j\k4B!`Y.&L@h:5a3g)"&Z@C%7J=T2;".pH^cpfA>(&C./D#DW'Vk"ahfoSj"BkrA>(3AADnHZEH2[<$Pf'raelO]iHf<\lMg3Q;6j"1;6k-M[Q!JpIrnq[/6$/QP.)-2pGOU.O+Hc[(*s>'fp(:j/]O9C<H$@'oaiDW(Z?mBmVafq,muS5LZuni4,8J>Z4%[rM3<R]Lm!I-Yj&.]N>IL$=f@,sVW;ZM/mg=H.PU:c]:ri0-KCDmLD^j[age/Z;6j#^dSHLt,>&`O127_F4,(9')(f*V:!%f20=3-1W6."-fCpaJ&#9PTfj\IK+eLkP,1L2ROO&fIKt7[bPhi8u'B,s-9(&,rDe<!FZbgk<0(W?^jn3DtVcD]m$qccQU1BrQgNC6nbjM.G5N0Hf8M=V2:T2PsUYIT;)#,"&iMqDr\_fN>9IC5@fb3Cql%Kcs$e<q5o_moqfD[+Nb6-0#e'"U^_?g\(dYi!A@PS6;1nak2S4m2o/a,D0-[-pG/HCWJVi/5^>mO.)o5M:!6(,:qRK2L/qW+b6FWiRBU_d=VI,j(2,[?ik^$(Whb1)-l#i.EfbCEB%"UN8^]ep\s$*EDQk*#h<cjDbp;lu$NROkgU93p:*]=EBfKV,%&7,4(TS(=HihkT5!:XWdI+^cLsnT'>Za[/YMg++RidGHdg,Q&su=/NX`;,-E`57/8!2%>jZlFNZ(iJ.GD^6V'1RtHn]=_IjRo<f:#beXUfJO*GH1*XhoclAE%2[dck>R9`M<7^IlW'8*kiO=A(\^Bu(,SrcX5Yu@*4L0t@,e4K?!J>EVRCFED\.sH(E:Ik0a+BuATQEKp!:RX80bYqp4eWNC.+cdU5tG&,$PrredPARNH'S^;!j5\Xc7_FReoaV$":l?6.n@me@!VL.cl>"Y=#[mUO=YJW#d.okdJr=:_J]NhibGWWJ@%bs.od.4^d2>@=&S[;jAccJ_#0p1qui/=<%:cWp;-QYW_t0'4$%g4>PN27ISiOYYXDcl5XC2,jVKddQ.NUd#soU[^SijO"7m:K':dD_Zp%A=ALk<F0FE&'>j5180M.QJ32&.2RZpZs0.BF'1;Kl0M3MG3/FWQR\q<rCHmqE+95Ym]^gJU(L/TL2=VDC%?n4bc$<`O&@1ZP`3D$@e+U\sV*0tVcRd5ik(5,ki"\UlGFs7O(0FN+X/hL5GVh'g#KV?bk*$:K'OEEo<"lU;*b&Limj.g^#0*U;G3p_c_Y?$<-b_EE&b(j0OWsDjq%n=^R>5%[IfiJ`2_FXK0^9#t8rG4lGoi2QHTX/WV0cNj]Zeg]tCE^n)QXN"!\lb`8;G(_7(N,#USdPTD,io,=AP\['De;!2H&u3sOQ<Vs.C(WVBj-hH6C8S&6jI6Yg/gSm_k/SoFY(k1$Ia'd@u-/!F.g``Os)k%:..@klQS)"cA'ce!BI?aZ[/uSJrko=01PhY%fRRJ`qcP~>
+endstream
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+21 0 obj
+<<
+/Contents 22 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.1
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 23 0 R
+/F2 9 0 R
+/F2-0 24 0 R
+/F3 12 0 R
+/F4 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+22 0 obj
+<<
+/Length 2686
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 51.02362 31.1811 Tm (India Air Quality Monitoring & Analysis System) Tj T* ET
+BT 1 0 0 1 520.4845 31.1811 Tm (Page 3) Tj T* ET
+.835294 .870588 .898039 RG
+n 51.02362 42.51969 m 544.252 42.51969 l S
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (TABLE OF CONTENTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 750.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 1. Introduction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 731.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 2. Problem Statement and Objectives) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 713.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 3. Scope and Limitations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 694.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 4. Dataset Description) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 676.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 5. Tools and Technologies) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 657.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 6. Methodology) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 639.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 7. Data Cleaning and Preprocessing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 620.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 8. Exploratory Data Analysis and Results) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 602.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 9. Statistical and Correlation Analysis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 583.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 10. Major Findings) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 565.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 11. Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 546.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 12. Future Scope) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 528.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 13. References) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 509.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Appendix A: Key Python Code) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.35 0.35 0.35 rg
+/gRLs0 gs
+BT
+/F2-0 62 Tf
+74.4 TL
+ET
+0.707107 0.707107 -0.707107 0.707107 297.6378 420.9449 cm
+BT
+1 0 0 1 -225.711 -20 Tm
+(Peer Bilal Shah) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+23 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+25 0 obj
+<<
+/Contents 26 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.1
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 27 0 R
+/F2 9 0 R
+/F2-0 28 0 R
+/F3 12 0 R
+/F4 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 8241
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 51.02362 31.1811 Tm (India Air Quality Monitoring & Analysis System) Tj T* ET
+BT 1 0 0 1 520.4845 31.1811 Tm (Page 4) Tj T* ET
+.835294 .870588 .898039 RG
+n 51.02362 42.51969 m 544.252 42.51969 l S
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (1. INTRODUCTION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 712.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 41.2 Tm /F1 8.8 Tf 12.5 TL (Air pollution is an important environmental concern because air quality varies across locations and over time. Monitoring air) Tj T* (quality helps describe these differences and supports evidence-based discussion of environmental conditions. The Air) Tj T* (Quality Index \(AQI\) provides a summarized indicator, while pollutant measurements provide additional information about) Tj T* (substances recorded in the atmosphere.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 669.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 28.7 Tm /F1 8.8 Tf 12.5 TL (This project explores daily observations from multiple Indian cities using Python. It inspects and prepares the dataset,) Tj T* (calculates descriptive statistics, compares cities and time periods, examines correlations and creates visualizations. It is a) Tj T* (descriptive data-analysis project, not a predictive system.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 641.2008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (2. PROBLEM STATEMENT AND OBJECTIVES) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 597.7008 cm
+q
+BT 1 0 0 1 0 28.7 Tm 12.5 TL /F2 8.8 Tf .141176 .215686 .27451 rg (Problem statement:) Tj /F1 8.8 Tf ( The multi-city dataset contains missing pollutant measurements and variation in AQI. A structured) Tj T* (analysis is required to examine city-wise differences, temporal patterns, AQI category distribution and statistical) Tj T* (relationships between pollutant measurements and AQI.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 576.7008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Objectives) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 558.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Load and inspect the India air-quality dataset using Python.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 539.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Identify missing values, duplicate records, data types and date coverage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 521.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Prepare a cleaned working dataset without inventing pollutant readings.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 502.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Compare average AQI across cities and years.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 484.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Examine AQI category distribution by city and across the dataset.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 465.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Investigate unusually high AQI observations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 447.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Calculate descriptive statistics and pollutant\226AQI correlations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 428.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Create and save charts that communicate the main results.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 400.7008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (3. SCOPE AND LIMITATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 369.7008 cm
+q
+BT 1 0 0 1 0 16.2 Tm 12.5 TL /F2 8.8 Tf .141176 .215686 .27451 rg (Included:) Tj /F1 8.8 Tf ( Python-based data loading, cleaning, descriptive statistics, grouping and aggregation, city comparisons,) Tj T* (time-based analysis, correlation analysis and static visualizations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 338.7008 cm
+q
+BT 1 0 0 1 0 16.2 Tm 12.5 TL /F2 8.8 Tf .141176 .215686 .27451 rg (Not included:) Tj /F1 8.8 Tf ( Machine learning, artificial intelligence, AQI prediction, forecasting, causal inference, live sensor collection or) Tj T* (a real-time monitoring dashboard.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 282.7008 cm
+q
+BT 1 0 0 1 0 41.2 Tm 12.5 TL /F2 8.8 Tf .141176 .215686 .27451 rg (Limitations:) Tj /F1 8.8 Tf ( The dataset ends on 1 July 2020, so 2020 is a partial year. City record counts differ substantially. Some) Tj T* (pollutant columns have missing observations. City-wise median filling was used where observations existed; missing values) Tj T* (remained where an entire city-pollutant group had no measurements. Missing AQI categories were filled using each city's) Tj T* (mode. These choices can affect summaries and category percentages. Correlation indicates association, not causation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 254.7008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (4. DATASET DESCRIPTION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 223.7008 cm
+q
+BT 1 0 0 1 0 16.2 Tm 12.5 TL /F1 8.8 Tf .141176 .215686 .27451 rg (The project used the Kaggle dataset titled ) Tj /F2 8.8 Tf (Air Quality Data in India) Tj /F1 8.8 Tf (, attributed in the project workflow to Rohan Rao. The) Tj T* (file analysed was ) Tj /F2 8.8 Tf (city_day.csv) Tj /F1 8.8 Tf (. The original loaded dataset contained 29,531 rows and 16 columns.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 77.95276 99.70079 cm
+q
+.090196 .196078 .301961 rg
+n 0 119 439.3701 -17 re f*
+1 1 1 rg
+n 0 102 439.3701 -17 re f*
+.952941 .964706 .972549 rg
+n 0 85 439.3701 -17 re f*
+1 1 1 rg
+n 0 68 439.3701 -17 re f*
+.952941 .964706 .972549 rg
+n 0 51 439.3701 -17 re f*
+1 1 1 rg
+n 0 34 439.3701 -17 re f*
+.952941 .964706 .972549 rg
+n 0 17 439.3701 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Dataset attribute) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Value) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Records) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (29,531) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Cities) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (26) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (First date) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2015-01-01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Last date) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2020-07-01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Original columns) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Duplicate rows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (None found during project inspection) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 119 m 439.3701 119 l S
+n 0 0 m 439.3701 0 l S
+n 0 0 m 0 119 l S
+n 439.3701 0 m 439.3701 119 l S
+n 0 102 m 439.3701 102 l S
+n 0 85 m 439.3701 85 l S
+n 0 68 m 439.3701 68 l S
+n 0 51 m 439.3701 51 l S
+n 0 34 m 439.3701 34 l S
+n 0 17 m 439.3701 17 l S
+n 155.9055 0 m 155.9055 119 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 68.70079 cm
+q
+BT 1 0 0 1 0 16.2 Tm 12.5 TL /F2 8.8 Tf .141176 .215686 .27451 rg (Original columns:) Tj /F1 8.8 Tf ( City, Date, PM2.5, PM10, NO, NO2, NOx, NH3, CO, SO2, O3, Benzene, Toluene, Xylene, AQI and) Tj T* (AQI_Bucket.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.35 0.35 0.35 rg
+/gRLs0 gs
+BT
+/F2-0 62 Tf
+74.4 TL
+ET
+0.707107 0.707107 -0.707107 0.707107 297.6378 420.9449 cm
+BT
+1 0 0 1 -225.711 -20 Tm
+(Peer Bilal Shah) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+27 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+28 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+29 0 obj
+<<
+/Contents 30 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.1
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 31 0 R
+/F2 9 0 R
+/F2-0 32 0 R
+/F3 12 0 R
+/F4 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+30 0 obj
+<<
+/Length 8930
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 51.02362 31.1811 Tm (India Air Quality Monitoring & Analysis System) Tj T* ET
+BT 1 0 0 1 520.4845 31.1811 Tm (Page 5) Tj T* ET
+.835294 .870588 .898039 RG
+n 51.02362 42.51969 m 544.252 42.51969 l S
+Q
+q
+1 0 0 1 57.02362 750.2008 cm
+q
+BT 1 0 0 1 0 28.7 Tm 12.5 TL /F2 8.8 Tf .141176 .215686 .27451 rg (Cities:) Tj /F1 8.8 Tf ( Ahmedabad, Aizawl, Amaravati, Amritsar, Bengaluru, Bhopal, Brajrajnagar, Chandigarh, Chennai, Coimbatore,) Tj T* (Delhi, Ernakulam, Gurugram, Guwahati, Hyderabad, Jaipur, Jorapokhar, Kochi, Kolkata, Lucknow, Mumbai, Patna,) Tj T* (Shillong, Talcher, Thiruvananthapuram and Visakhapatnam.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 722.2008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (5. TOOLS AND TECHNOLOGIES) Tj T* ET
+Q
+Q
+q
+1 0 0 1 77.95276 597.2008 cm
+q
+.090196 .196078 .301961 rg
+n 0 119 439.3701 -17 re f*
+1 1 1 rg
+n 0 102 439.3701 -17 re f*
+.952941 .964706 .972549 rg
+n 0 85 439.3701 -17 re f*
+1 1 1 rg
+n 0 68 439.3701 -17 re f*
+.952941 .964706 .972549 rg
+n 0 51 439.3701 -17 re f*
+1 1 1 rg
+n 0 34 439.3701 -17 re f*
+.952941 .964706 .972549 rg
+n 0 17 439.3701 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Tool) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Use) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Python) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Main programming language.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Jupyter Notebook) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Interactive environment for executing and documenting analysis.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Pandas) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Data loading, cleaning, grouping, aggregation and tabulation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (NumPy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Numerical operations and missing-value handling.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Matplotlib) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Charts and figure saving.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Seaborn) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Correlation heatmap visualization.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 119 m 439.3701 119 l S
+n 0 0 m 439.3701 0 l S
+n 0 0 m 0 119 l S
+n 439.3701 0 m 439.3701 119 l S
+n 0 102 m 439.3701 102 l S
+n 0 85 m 439.3701 85 l S
+n 0 68 m 439.3701 68 l S
+n 0 51 m 439.3701 51 l S
+n 0 34 m 439.3701 34 l S
+n 0 17 m 439.3701 17 l S
+n 119.0551 0 m 119.0551 119 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 569.2008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (6. METHODOLOGY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 550.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (The project followed a sequential data-analysis workflow:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 532.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Dataset loading: read city_day.csv into a Pandas DataFrame.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 513.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Initial exploration: inspect rows, column names, data types, descriptive statistics and missing-value counts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 495.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Data validation: check duplicates, convert Date to datetime, and examine date range and city coverage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 464.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL (\177 Data cleaning: create a separate working copy and apply city-wise median filling to numeric columns where city) Tj T* (observations were available.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 445.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Category completion: fill missing AQI_Bucket values using the mode within each city.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 427.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Saving processed data: export cleaned_air_quality.csv and reload it for analysis.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 408.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Exploratory analysis: use groupby, value_counts, crosstab, descriptive statistics and correlation calculations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 390.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Visualization: create charts and save them in the visualizations folder.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 362.2008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (7. DATA CLEANING AND PREPROCESSING) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 331.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL (A copy of the original DataFrame was created so that the raw dataset remained unchanged. Date was converted to Pandas) Tj T* (datetime format. No duplicate rows were found in the duplicate check.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 275.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 41.2 Tm /F1 8.8 Tf 12.5 TL -0.087985 Tw (Missing pollutant values were filled using the median of the same city for that pollutant. If a city had no observed values for a) Tj T* 0 Tw (particular pollutant, missing values were left missing rather than replaced with zero or another city's values. Missing AQI) Tj T* (values were filled with the city-wise median. Missing AQI_Bucket values were filled with the most frequent category \(mode\)) Tj T* (within each city.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 244.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL -0.119556 Tw (The cleaned dataset contained 29,531 rows and 16 original columns. AQI and AQI_Bucket had no remaining missing values) Tj T* 0 Tw (after these steps; some pollutant values remained missing for city-pollutant groups without measurements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 213.2008 cm
+q
+BT 1 0 0 1 0 16.2 Tm 12.5 TL /F2 8.8 Tf .141176 .215686 .27451 rg (Important:) Tj /F1 8.8 Tf ( Median-filled pollutant values are estimates for missing entries, not actual sensor measurements. This matters) Tj T* (when interpreting pollutant correlations and extreme-value investigations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 185.2008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (8. EXPLORATORY DATA ANALYSIS AND RESULTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 164.2008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (8.1 Average AQI by city) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 133.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL (Ahmedabad had the highest average AQI \(429.40\) and Aizawl had the lowest \(34.56\) in the cleaned dataset. These are) Tj T* (descriptive summaries and should be read alongside differences in city coverage and missing-value treatment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106.2992 77.20079 cm
+q
+.090196 .196078 .301961 rg
+n 0 51 382.6772 -17 re f*
+1 1 1 rg
+n 0 34 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 17 382.6772 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 38 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (City) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 38 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Mean AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Ahmedabad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (429.40) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Delhi) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (259.48) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 51 m 382.6772 51 l S
+n 0 0 m 0 51 l S
+n 382.6772 0 m 382.6772 51 l S
+n 0 0 m 382.6772 0 l S
+n 0 34 m 382.6772 34 l S
+n 0 17 m 382.6772 17 l S
+n 255.1181 0 m 255.1181 51 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.35 0.35 0.35 rg
+/gRLs0 gs
+BT
+/F2-0 62 Tf
+74.4 TL
+ET
+0.707107 0.707107 -0.707107 0.707107 297.6378 420.9449 cm
+BT
+1 0 0 1 -225.711 -20 Tm
+(Peer Bilal Shah) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+31 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+32 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+33 0 obj
+<<
+/Contents 34 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.1
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 35 0 R
+/F2 9 0 R
+/F2-0 36 0 R
+/F3 12 0 R
+/F4 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+34 0 obj
+<<
+/Length 12702
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 51.02362 31.1811 Tm (India Air Quality Monitoring & Analysis System) Tj T* ET
+BT 1 0 0 1 520.4845 31.1811 Tm (Page 6) Tj T* ET
+.835294 .870588 .898039 RG
+n 51.02362 42.51969 m 544.252 42.51969 l S
+Q
+q
+1 0 0 1 106.2992 362.7008 cm
+q
+.090196 .196078 .301961 rg
+n 0 425 382.6772 -17 re f*
+1 1 1 rg
+n 0 408 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 391 382.6772 -17 re f*
+1 1 1 rg
+n 0 374 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 357 382.6772 -17 re f*
+1 1 1 rg
+n 0 340 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 323 382.6772 -17 re f*
+1 1 1 rg
+n 0 306 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 289 382.6772 -17 re f*
+1 1 1 rg
+n 0 272 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 255 382.6772 -17 re f*
+1 1 1 rg
+n 0 238 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 221 382.6772 -17 re f*
+1 1 1 rg
+n 0 204 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 187 382.6772 -17 re f*
+1 1 1 rg
+n 0 170 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 153 382.6772 -17 re f*
+1 1 1 rg
+n 0 136 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 119 382.6772 -17 re f*
+1 1 1 rg
+n 0 102 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 85 382.6772 -17 re f*
+1 1 1 rg
+n 0 68 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 51 382.6772 -17 re f*
+1 1 1 rg
+n 0 34 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 17 382.6772 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 412 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (City) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 412 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Mean AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 395 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Patna) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 395 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (235.25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 378 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Gurugram) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 378 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (222.82) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 361 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Lucknow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 361 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (216.82) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 344 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Talcher) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 344 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (161.99) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 327 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Jorapokhar) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 327 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (150.31) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 310 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Brajrajnagar) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 310 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (143.50) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 293 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Guwahati) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 293 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (139.52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 276 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Kolkata) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 276 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (137.13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 259 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Jaipur) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 259 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (133.47) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 242 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Bhopal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 242 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (132.34) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 225 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Amritsar) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 225 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (118.45) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 208 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Visakhapatnam) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 208 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (115.03) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 191 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Chennai) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 191 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (113.60) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 174 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Hyderabad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 174 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (108.88) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 157 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Kochi) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 157 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (104.15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 140 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Mumbai) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 140 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (96.54) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 123 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Chandigarh) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 123 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (96.26) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 106 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Bengaluru) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 106 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (93.91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Amaravati) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (93.30) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Ernakulam) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (92.45) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Thiruvananthapuram) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (75.45) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Coimbatore) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (73.24) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Shillong) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (51.83) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Aizawl) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (34.56) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 425 m 382.6772 425 l S
+n 0 408 m 0 425 l S
+n 0 0 m 0 408 l S
+n 382.6772 408 m 382.6772 425 l S
+n 382.6772 0 m 382.6772 408 l S
+n 0 0 m 382.6772 0 l S
+n 0 408 m 382.6772 408 l S
+n 255.1181 408 m 255.1181 425 l S
+n 0 391 m 382.6772 391 l S
+n 0 374 m 382.6772 374 l S
+n 0 357 m 382.6772 357 l S
+n 0 340 m 382.6772 340 l S
+n 0 323 m 382.6772 323 l S
+n 0 306 m 382.6772 306 l S
+n 0 289 m 382.6772 289 l S
+n 0 272 m 382.6772 272 l S
+n 0 255 m 382.6772 255 l S
+n 0 238 m 382.6772 238 l S
+n 0 221 m 382.6772 221 l S
+n 0 204 m 382.6772 204 l S
+n 0 187 m 382.6772 187 l S
+n 0 170 m 382.6772 170 l S
+n 0 153 m 382.6772 153 l S
+n 0 136 m 382.6772 136 l S
+n 0 119 m 382.6772 119 l S
+n 0 102 m 382.6772 102 l S
+n 0 85 m 382.6772 85 l S
+n 0 68 m 382.6772 68 l S
+n 0 51 m 382.6772 51 l S
+n 0 34 m 382.6772 34 l S
+n 0 17 m 382.6772 17 l S
+n 255.1181 0 m 255.1181 408 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 341.7008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (8.2 Overall AQI category distribution) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106.2992 218.7008 cm
+q
+.090196 .196078 .301961 rg
+n 0 119 382.6772 -17 re f*
+1 1 1 rg
+n 0 102 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 85 382.6772 -17 re f*
+1 1 1 rg
+n 0 68 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 51 382.6772 -17 re f*
+1 1 1 rg
+n 0 34 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 17 382.6772 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (AQI category) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Records) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Moderate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (10,868) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Satisfactory) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (10,074) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Poor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2,791) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Very Poor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2,337) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Severe) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2,013) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Good) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (1,448) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 119 m 382.6772 119 l S
+n 0 0 m 382.6772 0 l S
+n 0 0 m 0 119 l S
+n 382.6772 0 m 382.6772 119 l S
+n 0 102 m 382.6772 102 l S
+n 0 85 m 382.6772 85 l S
+n 0 68 m 382.6772 68 l S
+n 0 51 m 382.6772 51 l S
+n 0 34 m 382.6772 34 l S
+n 0 17 m 382.6772 17 l S
+n 212.5984 0 m 212.5984 119 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 192.7008 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 12.5 Tm /F1 7.5 Tf 10 TL (Moderate was the largest category, followed by Satisfactory. These counts include AQI_Bucket values completed using city-wise mode) Tj T* (imputation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 171.7008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (8.3 Yearly average AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106.2992 65.70079 cm
+q
+.090196 .196078 .301961 rg
+n 0 102 382.6772 -17 re f*
+1 1 1 rg
+n 0 85 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 68 382.6772 -17 re f*
+1 1 1 rg
+n 0 51 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 34 382.6772 -17 re f*
+1 1 1 rg
+n 0 17 382.6772 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Year) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Mean AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2015) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (191.92) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2016) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (197.40) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2017) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (181.52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2018) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (175.19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2019) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (154.20) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 102 m 382.6772 102 l S
+n 0 0 m 0 102 l S
+n 382.6772 0 m 382.6772 102 l S
+n 0 0 m 382.6772 0 l S
+n 0 85 m 382.6772 85 l S
+n 0 68 m 382.6772 68 l S
+n 0 51 m 382.6772 51 l S
+n 0 34 m 382.6772 34 l S
+n 0 17 m 382.6772 17 l S
+n 212.5984 0 m 212.5984 102 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.35 0.35 0.35 rg
+/gRLs0 gs
+BT
+/F2-0 62 Tf
+74.4 TL
+ET
+0.707107 0.707107 -0.707107 0.707107 297.6378 420.9449 cm
+BT
+1 0 0 1 -225.711 -20 Tm
+(Peer Bilal Shah) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+35 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+36 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+37 0 obj
+<<
+/Contents 38 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.1
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 39 0 R
+/F2 9 0 R
+/F2-0 40 0 R
+/F3 12 0 R
+/F4 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+38 0 obj
+<<
+/Length 13746
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 51.02362 31.1811 Tm (India Air Quality Monitoring & Analysis System) Tj T* ET
+BT 1 0 0 1 520.4845 31.1811 Tm (Page 7) Tj T* ET
+.835294 .870588 .898039 RG
+n 51.02362 42.51969 m 544.252 42.51969 l S
+Q
+q
+1 0 0 1 106.2992 753.7008 cm
+q
+.090196 .196078 .301961 rg
+n 0 34 382.6772 -17 re f*
+1 1 1 rg
+n 0 17 382.6772 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 21 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Year) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 21 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Mean AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2020*) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (113.30) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 34 m 382.6772 34 l S
+n 0 17 m 0 34 l S
+n 0 0 m 0 17 l S
+n 382.6772 17 m 382.6772 34 l S
+n 382.6772 0 m 382.6772 17 l S
+n 0 0 m 382.6772 0 l S
+n 0 17 m 382.6772 17 l S
+n 212.5984 17 m 212.5984 34 l S
+n 212.5984 0 m 212.5984 17 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 727.7008 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 12.5 Tm /F1 7.5 Tf 10 TL (*2020 covers data only through 1 July 2020 and is not a complete calendar year. The observed yearly averages declined after 2016 in this) Tj T* (dataset; the partial 2020 value should not be directly compared with full years.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 706.7008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (8.4 Monthly average AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106.2992 481.7008 cm
+q
+.090196 .196078 .301961 rg
+n 0 221 382.6772 -17 re f*
+1 1 1 rg
+n 0 204 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 187 382.6772 -17 re f*
+1 1 1 rg
+n 0 170 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 153 382.6772 -17 re f*
+1 1 1 rg
+n 0 136 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 119 382.6772 -17 re f*
+1 1 1 rg
+n 0 102 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 85 382.6772 -17 re f*
+1 1 1 rg
+n 0 68 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 51 382.6772 -17 re f*
+1 1 1 rg
+n 0 34 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 17 382.6772 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 208 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Month) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 208 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Mean AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 191 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (January) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 191 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (220.48) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 174 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (February) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 174 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (197.47) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 157 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (March) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 157 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (163.82) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 140 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (April) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 140 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (145.13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 123 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (May) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 123 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (140.24) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 106 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (June) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 106 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (127.28) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (July) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (120.53) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (August) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (120.72) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (September) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (122.57) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (October) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (179.43) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (November) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (231.66) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (December) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (218.06) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 221 m 382.6772 221 l S
+n 0 0 m 382.6772 0 l S
+n 0 0 m 0 221 l S
+n 382.6772 0 m 382.6772 221 l S
+n 0 204 m 382.6772 204 l S
+n 0 187 m 382.6772 187 l S
+n 0 170 m 382.6772 170 l S
+n 0 153 m 382.6772 153 l S
+n 0 136 m 382.6772 136 l S
+n 0 119 m 382.6772 119 l S
+n 0 102 m 382.6772 102 l S
+n 0 85 m 382.6772 85 l S
+n 0 68 m 382.6772 68 l S
+n 0 51 m 382.6772 51 l S
+n 0 34 m 382.6772 34 l S
+n 0 17 m 382.6772 17 l S
+n 212.5984 0 m 212.5984 221 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 450.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL (November had the highest combined monthly mean AQI \(231.66\), while July had the lowest \(120.53\). These averages pool) Tj T* (available cities and years; individual cities may show different seasonal patterns.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 429.7008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (8.5 Delhi yearly trend) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106.2992 306.7008 cm
+q
+.090196 .196078 .301961 rg
+n 0 119 382.6772 -17 re f*
+1 1 1 rg
+n 0 102 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 85 382.6772 -17 re f*
+1 1 1 rg
+n 0 68 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 51 382.6772 -17 re f*
+1 1 1 rg
+n 0 34 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 17 382.6772 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Year) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Delhi mean AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2015) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (297.02) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2016) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (301.25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2017) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (256.73) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2018) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (249.16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2019) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (232.10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2020*) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (181.67) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 119 m 382.6772 119 l S
+n 0 0 m 382.6772 0 l S
+n 0 0 m 0 119 l S
+n 382.6772 0 m 382.6772 119 l S
+n 0 102 m 382.6772 102 l S
+n 0 85 m 382.6772 85 l S
+n 0 68 m 382.6772 68 l S
+n 0 51 m 382.6772 51 l S
+n 0 34 m 382.6772 34 l S
+n 0 17 m 382.6772 17 l S
+n 212.5984 0 m 212.5984 119 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 275.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL (Delhi's highest annual average in the analysed period was 301.25 in 2016. The annual average declined in subsequent) Tj T* (years. The 2020 figure represents only the available portion through 1 July.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 254.7008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (8.6 Highest and lowest city by year) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 131.7008 cm
+q
+.090196 .196078 .301961 rg
+n 0 119 453.5433 -17 re f*
+1 1 1 rg
+n 0 102 453.5433 -17 re f*
+.952941 .964706 .972549 rg
+n 0 85 453.5433 -17 re f*
+1 1 1 rg
+n 0 68 453.5433 -17 re f*
+.952941 .964706 .972549 rg
+n 0 51 453.5433 -17 re f*
+1 1 1 rg
+n 0 34 453.5433 -17 re f*
+.952941 .964706 .972549 rg
+n 0 17 453.5433 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Year) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61.69291 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Highest city) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180.748 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Mean) Tj T* ET
+Q
+Q
+q
+1 0 0 1 251.6142 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Lowest city) Tj T* ET
+Q
+Q
+q
+1 0 0 1 387.6772 106 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Mean) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2015) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61.69291 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Ahmedabad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180.748 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (331.50) Tj T* ET
+Q
+Q
+q
+1 0 0 1 251.6142 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Mumbai) Tj T* ET
+Q
+Q
+q
+1 0 0 1 387.6772 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (91.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2016) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61.69291 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Ahmedabad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180.748 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (360.74) Tj T* ET
+Q
+Q
+q
+1 0 0 1 251.6142 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Mumbai) Tj T* ET
+Q
+Q
+q
+1 0 0 1 387.6772 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (91.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2017) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61.69291 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Ahmedabad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180.748 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (417.44) Tj T* ET
+Q
+Q
+q
+1 0 0 1 251.6142 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Thiruvananthapuram) Tj T* ET
+Q
+Q
+q
+1 0 0 1 387.6772 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (68.48) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2018) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61.69291 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Ahmedabad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180.748 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (617.05) Tj T* ET
+Q
+Q
+q
+1 0 0 1 251.6142 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Thiruvananthapuram) Tj T* ET
+Q
+Q
+q
+1 0 0 1 387.6772 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (83.29) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2019) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61.69291 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Ahmedabad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180.748 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (511.66) Tj T* ET
+Q
+Q
+q
+1 0 0 1 251.6142 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Shillong) Tj T* ET
+Q
+Q
+q
+1 0 0 1 387.6772 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (46.25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2020*) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61.69291 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Ahmedabad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180.748 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (247.52) Tj T* ET
+Q
+Q
+q
+1 0 0 1 251.6142 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Aizawl) Tj T* ET
+Q
+Q
+q
+1 0 0 1 387.6772 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (34.56) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 119 m 453.5433 119 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 119 l S
+n 453.5433 0 m 453.5433 119 l S
+n 0 102 m 453.5433 102 l S
+n 0 85 m 453.5433 85 l S
+n 0 68 m 453.5433 68 l S
+n 0 51 m 453.5433 51 l S
+n 0 34 m 453.5433 34 l S
+n 0 17 m 453.5433 17 l S
+n 56.69291 0 m 56.69291 119 l S
+n 175.748 0 m 175.748 119 l S
+n 246.6142 0 m 246.6142 119 l S
+n 382.6772 0 m 382.6772 119 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 100.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL (Ahmedabad had the highest city average in each analysed year from 2015 to 2020. The lowest city varied by year. The) Tj T* (2020 values cover only the partial year.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.35 0.35 0.35 rg
+/gRLs0 gs
+BT
+/F2-0 62 Tf
+74.4 TL
+ET
+0.707107 0.707107 -0.707107 0.707107 297.6378 420.9449 cm
+BT
+1 0 0 1 -225.711 -20 Tm
+(Peer Bilal Shah) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+39 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+40 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+41 0 obj
+<<
+/Contents 42 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.1
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 43 0 R
+/F2 9 0 R
+/F2-0 44 0 R
+/F3 12 0 R
+/F4 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+42 0 obj
+<<
+/Length 10750
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 51.02362 31.1811 Tm (India Air Quality Monitoring & Analysis System) Tj T* ET
+BT 1 0 0 1 520.4845 31.1811 Tm (Page 8) Tj T* ET
+.835294 .870588 .898039 RG
+n 51.02362 42.51969 m 544.252 42.51969 l S
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (9. STATISTICAL AND CORRELATION ANALYSIS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 747.7008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (9.1 Overall descriptive statistics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106.2992 641.7008 cm
+q
+.090196 .196078 .301961 rg
+n 0 102 382.6772 -17 re f*
+1 1 1 rg
+n 0 85 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 68 382.6772 -17 re f*
+1 1 1 rg
+n 0 51 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 34 382.6772 -17 re f*
+1 1 1 rg
+n 0 17 382.6772 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Measure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Mean AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (165.37) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Median AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (117.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Maximum AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2049.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Minimum AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (13.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Standard deviation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (135.32) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 102 m 382.6772 102 l S
+n 0 0 m 382.6772 0 l S
+n 0 0 m 0 102 l S
+n 382.6772 0 m 382.6772 102 l S
+n 0 85 m 382.6772 85 l S
+n 0 68 m 382.6772 68 l S
+n 0 51 m 382.6772 51 l S
+n 0 34 m 382.6772 34 l S
+n 0 17 m 382.6772 17 l S
+n 212.5984 0 m 212.5984 102 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 610.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL -0.085536 Tw (The mean is higher than the median, indicating that high AQI observations pull the arithmetic average upward. The standard) Tj T* 0 Tw (deviation of 135.32 indicates substantial variation in AQI values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 589.7008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (9.2 Investigation of extreme AQI observations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 558.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL (The project identified 543 records with AQI greater than 500. Their mean AQI was 753.67, median 633, standard deviation) Tj T* (291.33 and maximum 2049. The city distribution was:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106.2992 366.7008 cm
+q
+.090196 .196078 .301961 rg
+n 0 187 382.6772 -17 re f*
+1 1 1 rg
+n 0 170 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 153 382.6772 -17 re f*
+1 1 1 rg
+n 0 136 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 119 382.6772 -17 re f*
+1 1 1 rg
+n 0 102 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 85 382.6772 -17 re f*
+1 1 1 rg
+n 0 68 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 51 382.6772 -17 re f*
+1 1 1 rg
+n 0 34 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 17 382.6772 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 174 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (City) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 174 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Records above 500) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 157 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Ahmedabad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 157 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (412) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 140 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Delhi) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 140 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (48) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 123 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Patna) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 123 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 106 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Gurugram) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 106 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (22) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Lucknow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Jorapokhar) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Amritsar) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Hyderabad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Talcher) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Guwahati) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (2) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 187 m 382.6772 187 l S
+n 0 0 m 382.6772 0 l S
+n 0 0 m 0 187 l S
+n 382.6772 0 m 382.6772 187 l S
+n 0 170 m 382.6772 170 l S
+n 0 153 m 382.6772 153 l S
+n 0 136 m 382.6772 136 l S
+n 0 119 m 382.6772 119 l S
+n 0 102 m 382.6772 102 l S
+n 0 85 m 382.6772 85 l S
+n 0 68 m 382.6772 68 l S
+n 0 51 m 382.6772 51 l S
+n 0 34 m 382.6772 34 l S
+n 0 17 m 382.6772 17 l S
+n 212.5984 0 m 212.5984 187 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 310.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 41.2 Tm /F1 8.8 Tf 12.5 TL (Ahmedabad accounted for 412 of the 543 records above 500. The ten highest AQI observations inspected were all from) Tj T* (Ahmedabad. Comparing the original and cleaned record for Ahmedabad on 19 February 2018 showed an original AQI of) Tj T* (2049; PM10 and SO2 were missing in the original row and were filled with city medians in the cleaned copy. AQI itself was) Tj T* (retained. This demonstrates why imputed values and original observations must be distinguished.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 267.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 28.7 Tm /F1 8.8 Tf 12.5 TL (The project did not automatically remove extreme AQI records. A high value alone does not prove a data error. Further) Tj T* (validation against original measurement records or dataset documentation would be required to establish whether any) Tj T* (extreme value is erroneous.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 246.2008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (9.3 Correlation between pollutants and AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 215.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL (Pearson correlation coefficients were calculated using the pollutant columns and AQI in the cleaned dataset. Results) Tj T* (ordered from strongest to weakest positive correlation:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106.2992 74.20079 cm
+q
+.090196 .196078 .301961 rg
+n 0 136 382.6772 -17 re f*
+1 1 1 rg
+n 0 119 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 102 382.6772 -17 re f*
+1 1 1 rg
+n 0 85 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 68 382.6772 -17 re f*
+1 1 1 rg
+n 0 51 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 34 382.6772 -17 re f*
+1 1 1 rg
+n 0 17 382.6772 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 123 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Pollutant) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 123 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Correlation with AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 106 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (CO) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 106 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.682) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (PM2.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 89 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.619) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (NO2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.535) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (PM10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.494) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (SO2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.488) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (NOx) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.421) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (NO) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.408) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 136 m 382.6772 136 l S
+n 0 0 m 0 136 l S
+n 382.6772 0 m 382.6772 136 l S
+n 0 0 m 382.6772 0 l S
+n 0 119 m 382.6772 119 l S
+n 0 102 m 382.6772 102 l S
+n 0 85 m 382.6772 85 l S
+n 0 68 m 382.6772 68 l S
+n 0 51 m 382.6772 51 l S
+n 0 34 m 382.6772 34 l S
+n 0 17 m 382.6772 17 l S
+n 212.5984 0 m 212.5984 136 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.35 0.35 0.35 rg
+/gRLs0 gs
+BT
+/F2-0 62 Tf
+74.4 TL
+ET
+0.707107 0.707107 -0.707107 0.707107 297.6378 420.9449 cm
+BT
+1 0 0 1 -225.711 -20 Tm
+(Peer Bilal Shah) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+43 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+44 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+45 0 obj
+<<
+/Contents 46 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.1
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 47 0 R
+/F2 9 0 R
+/F2-0 48 0 R
+/F3 12 0 R
+/F4 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+46 0 obj
+<<
+/Length 8318
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 51.02362 31.1811 Tm (India Air Quality Monitoring & Analysis System) Tj T* ET
+BT 1 0 0 1 520.4845 31.1811 Tm (Page 9) Tj T* ET
+.835294 .870588 .898039 RG
+n 51.02362 42.51969 m 544.252 42.51969 l S
+Q
+q
+1 0 0 1 106.2992 685.7008 cm
+q
+.090196 .196078 .301961 rg
+n 0 102 382.6772 -17 re f*
+1 1 1 rg
+n 0 85 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 68 382.6772 -17 re f*
+1 1 1 rg
+n 0 51 382.6772 -17 re f*
+.952941 .964706 .972549 rg
+n 0 34 382.6772 -17 re f*
+1 1 1 rg
+n 0 17 382.6772 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Pollutant) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Correlation with AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Toluene) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 72 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.299) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (O3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 55 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.202) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (NH3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.199) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Xylene) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 21 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.162) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (Benzene) Tj T* ET
+Q
+Q
+q
+1 0 0 1 217.5984 4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.3 Tf 9 TL (0.045) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .870588 .898039 RG
+.35 w
+n 0 102 m 382.6772 102 l S
+n 0 85 m 0 102 l S
+n 0 0 m 0 85 l S
+n 382.6772 85 m 382.6772 102 l S
+n 382.6772 0 m 382.6772 85 l S
+n 0 0 m 382.6772 0 l S
+n 0 85 m 382.6772 85 l S
+n 212.5984 85 m 212.5984 102 l S
+n 0 68 m 382.6772 68 l S
+n 0 51 m 382.6772 51 l S
+n 0 34 m 382.6772 34 l S
+n 0 17 m 382.6772 17 l S
+n 212.5984 0 m 212.5984 85 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 629.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 41.2 Tm /F1 8.8 Tf 12.5 TL (CO showed the strongest positive linear correlation with AQI \(0.682\), followed by PM2.5 \(0.619\) and NO2 \(0.535\). Benzene) Tj T* (had the weakest correlation \(0.045\). These values describe linear association and do not show that a pollutant causes AQI) Tj T* -0.089015 Tw (to change. Because missing pollutant values were partly filled using city medians, the correlations should be interpreted with) Tj T* 0 Tw (that preprocessing limitation in mind.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 601.7008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (10. MAJOR FINDINGS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 583.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 The dataset contains 29,531 records from 26 Indian cities, covering 1 January 2015 to 1 July 2020.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 564.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Ahmedabad had the highest overall city mean AQI \(429.40\), while Aizawl had the lowest \(34.56\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 546.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 The overall mean AQI was 165.37 and the median was 117.00.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 527.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 The largest AQI category count was Moderate \(10,868\), followed by Satisfactory \(10,074\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 509.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 November had the highest combined monthly mean AQI \(231.66\); July had the lowest \(120.53\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 490.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Ahmedabad had the highest average AQI in each analysed year from 2015 to 2020.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 472.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 There were 543 records with AQI above 500; 412 were from Ahmedabad.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 453.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 CO had the strongest positive correlation with AQI among the pollutant columns \(0.682\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 435.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 The analysis is descriptive; it does not establish causes or predict future AQI.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 407.2008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (11. CONCLUSION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 338.7008 cm
+q
+BT 1 0 0 1 0 53.7 Tm 12.5 TL /F1 8.8 Tf .141176 .215686 .27451 rg (The India Air Quality Monitoring & Analysis System demonstrates how Python can be used to examine a multi-city historical) Tj T* -0.077143 Tw (air-quality dataset. The project covered data loading, validation, missing-value treatment, descriptive statistics, city-level and) Tj T* 0 Tw (time-based comparisons, extreme-value investigation, pollutant correlation and visualization. The analysis highlighted) Tj T* (differences between cities and identified Ahmedabad as having the highest overall average AQI in the cleaned dataset,) Tj T* (while Aizawl had the lowest. CO had the strongest positive correlation with AQI among the pollutant variables examined.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 295.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 28.7 Tm /F1 8.8 Tf 12.5 TL (Results must be understood in the context of missing measurements, city-wise imputation, uneven observation counts and) Tj T* (the partial 2020 period. The project does not use machine learning, AI or prediction models. It fulfils its objective as a) Tj T* (Python-only descriptive data-analysis project.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 267.2008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (12. FUTURE SCOPE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 248.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Add newer, regularly updated air-quality observations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 230.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Use additional verified sources to cross-check extreme values and missing measurements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 211.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Study city-specific seasonal patterns rather than relying only on pooled monthly averages.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 193.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Build an interactive descriptive dashboard using the analysed data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 174.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Document data-quality flags distinguishing original measurements from imputed values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 156.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (\177 Compare cities across consistent date windows and adequate observation coverage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 128.2008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (13. REFERENCES) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 97.20079 cm
+q
+BT 1 0 0 1 0 16.2 Tm 12.5 TL /F1 8.8 Tf .141176 .215686 .27451 rg (1. Rao, Rohan. ) Tj /F3 8.8 Tf (Air Quality Data in India) Tj /F1 8.8 Tf (, Kaggle dataset. The project workflow used the city_day.csv file. Add the exact) Tj T* (dataset URL and access date before college submission if required.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 78.70079 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (2. Pandas documentation: https://pandas.pydata.org/docs/) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.35 0.35 0.35 rg
+/gRLs0 gs
+BT
+/F2-0 62 Tf
+74.4 TL
+ET
+0.707107 0.707107 -0.707107 0.707107 297.6378 420.9449 cm
+BT
+1 0 0 1 -225.711 -20 Tm
+(Peer Bilal Shah) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+47 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+48 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+49 0 obj
+<<
+/Contents 50 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.1
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 51 0 R
+/F2 9 0 R
+/F2-0 52 0 R
+/F3 12 0 R
+/F4 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+50 0 obj
+<<
+/Length 4727
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 7.5 Tf 9 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 51.02362 31.1811 Tm (India Air Quality Monitoring & Analysis System) Tj T* ET
+BT 1 0 0 1 516.3145 31.1811 Tm (Page 10) Tj T* ET
+.835294 .870588 .898039 RG
+n 51.02362 42.51969 m 544.252 42.51969 l S
+Q
+q
+1 0 0 1 57.02362 775.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (3. NumPy documentation: https://numpy.org/doc/) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 756.7008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (4. Matplotlib documentation: https://matplotlib.org/stable/) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 738.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 3.7 Tm /F1 8.8 Tf 12.5 TL (5. Seaborn documentation: https://seaborn.pydata.org/) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 710.2008 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (APPENDIX A: KEY PYTHON CODE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 679.2008 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 16.2 Tm /F1 8.8 Tf 12.5 TL (The following are representative excerpts of the main operations. The complete working code is in the project Jupyter) Tj T* (Notebook.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 658.2008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (A1. Importing libraries and loading data) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 637.2008 cm
+q
+.945098 .956863 .964706 rg
+n 31 -5 455.2283 27 re f*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 36 10.2 Tm /F4 6.8 Tf 8.5 TL (import pandas as pd import numpy as np import matplotlib.pyplot as plt import seaborn as sns df =) Tj T* (pd.read_csv\("../data/raw/city_day.csv"\) df["Date"] = pd.to_datetime\(df["Date"]\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 616.2008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (A2. City-wise median filling for pollutant columns) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 586.7008 cm
+q
+.945098 .956863 .964706 rg
+n 31 -5 455.2283 35.5 re f*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 36 18.7 Tm /F4 6.8 Tf 8.5 TL (df_clean = df.copy\(\) pollutants = ["PM2.5", "PM10", "NO", "NO2", "NOx", "NH3", "CO", "SO2", "O3", "Benzene",) Tj T* ("Toluene", "Xylene"] for column in pollutants: df_clean[column] = df_clean.groupby\("City"\)[column].transform\() Tj T* (lambda x: x.fillna\(x.median\(\)\) \)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 565.7008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (A3. City-wise mean AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 544.7008 cm
+q
+.945098 .956863 .964706 rg
+n 31 -5 455.2283 27 re f*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 36 10.2 Tm /F4 6.8 Tf 8.5 TL (city_aqi = df_clean.groupby\("City"\)["AQI"].mean\(\) city_aqi = city_aqi.sort_values\(ascending=False\)) Tj T* (print\(city_aqi.round\(2\)\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 523.7008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (A4. AQI category percentage by city) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 502.7008 cm
+q
+.945098 .956863 .964706 rg
+n 31 -5 455.2283 27 re f*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 36 10.2 Tm /F4 6.8 Tf 8.5 TL (city_category_percentage = pd.crosstab\( df_clean["City"], df_clean["AQI_Bucket"], normalize="index" \) * 100) Tj T* (print\(city_category_percentage.round\(2\)\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 481.7008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (A5. Pollutant correlation with AQI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 452.2008 cm
+q
+.945098 .956863 .964706 rg
+n 31 -5 455.2283 35.5 re f*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 36 18.7 Tm /F4 6.8 Tf 8.5 TL (pollutant_columns = ["PM2.5", "PM10", "NO", "NO2", "NOx", "NH3", "CO", "SO2", "O3", "Benzene", "Toluene",) Tj T* ("Xylene"] correlation = df_clean[pollutant_columns + ["AQI"]].corr\(\)) Tj T* (print\(correlation["AQI"].drop\("AQI"\).sort_values\(ascending=False\)\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 431.2008 cm
+q
+.094118 .486275 .501961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (A6. Saving a visualization) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 401.7008 cm
+q
+.945098 .956863 .964706 rg
+n 31 -5 455.2283 35.5 re f*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 36 18.7 Tm /F4 6.8 Tf 8.5 TL (plt.figure\(figsize=\(10, 6\)\) city_aqi.plot\(kind="bar"\) plt.title\("Average AQI by City"\) plt.xlabel\("City"\)) Tj T* (plt.ylabel\("Average AQI"\) plt.tight_layout\(\) plt.savefig\("../visualizations/average_aqi_by_city.png",) Tj T* (dpi=300\) plt.show\(\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 387.7008 cm
+Q
+q
+1 0 0 1 57.02362 371.7008 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 5 Tm /F1 11 Tf 16 TL 195.3877 0 Td (END OF REPORT) Tj T* -195.3877 0 Td ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.35 0.35 0.35 rg
+/gRLs0 gs
+BT
+/F2-0 62 Tf
+74.4 TL
+ET
+0.707107 0.707107 -0.707107 0.707107 297.6378 420.9449 cm
+BT
+1 0 0 1 -225.711 -20 Tm
+(Peer Bilal Shah) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+51 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+52 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 53
+0000000000 65535 f 
+0000000015 00000 n 
+0000000139 00000 n 
+0000000262 00000 n 
+0000000311 00000 n 
+0000000652 00000 n 
+0000005591 00000 n 
+0000005698 00000 n 
+0000005805 00000 n 
+0000005912 00000 n 
+0000006024 00000 n 
+0000006137 00000 n 
+0000006250 00000 n 
+0000006366 00000 n 
+0000006472 00000 n 
+0000006868 00000 n 
+0000010668 00000 n 
+0000012619 00000 n 
+0000033543 00000 n 
+0000033651 00000 n 
+0000033759 00000 n 
+0000033872 00000 n 
+0000034191 00000 n 
+0000036930 00000 n 
+0000037038 00000 n 
+0000037151 00000 n 
+0000037470 00000 n 
+0000045764 00000 n 
+0000045872 00000 n 
+0000045985 00000 n 
+0000046304 00000 n 
+0000055287 00000 n 
+0000055395 00000 n 
+0000055508 00000 n 
+0000055827 00000 n 
+0000068583 00000 n 
+0000068691 00000 n 
+0000068804 00000 n 
+0000069123 00000 n 
+0000082923 00000 n 
+0000083031 00000 n 
+0000083144 00000 n 
+0000083463 00000 n 
+0000094267 00000 n 
+0000094375 00000 n 
+0000094488 00000 n 
+0000094807 00000 n 
+0000103178 00000 n 
+0000103286 00000 n 
+0000103399 00000 n 
+0000103718 00000 n 
+0000108498 00000 n 
+0000108606 00000 n 
+trailer
+<<
+/Size 53
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+108719
+%%EOF
