@@ -1,48 +1,74 @@
-Hi, I'm Bilal Ahmad Shah 👋
+# India Air Quality Analysis
 
-Aspiring Data Analyst | Python Developer | Data Science & AI Enthusiast
+## Project Overview
+This project focuses on analysing historical air quality data across different cities in India using Python. It explores pollution levels, AQI trends, pollutant relationships, and differences in air quality between cities.
 
-Welcome to my GitHub profile!
+## Objectives
+- Analyse air quality across Indian cities.
+- Identify the most and least polluted cities.
+- Study yearly and monthly AQI trends.
+- Understand the distribution of AQI categories.
+- Explore relationships between pollutants and AQI.
+- Present findings through data visualisations.
 
-I'm passionate about transforming data into meaningful insights and building practical solutions using programming, analytics, and emerging technologies.
+## Dataset
+- **Dataset:** Air Quality Data in India
+- **File:** `cleaned_air_quality.csv`
+- **Records:** 29,531
+- **Cities:** 26
+- **Period:** January 2015 – July 2020
 
-👨‍💻 About Me
+## Technologies Used
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 
-- 🎓 Background in Bachelor of Computer Applications (BCA)
-- 📊 Interested in Data Analytics and Data Science
-- 🐍 Learning and working with Python
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 📈 Interested in data visualization and business intelligence
-- 🌍 Based in Kashmir, India
+## Project Structure
+```text
+India-Air-Quality-Analysis/
+├── data/
+│   └── processed/
+│       └── cleaned_air_quality.csv
+├── notebooks/
+│   └── 01_Data_Collection_and_Exploration.ipynb
+├── visualizations/
+└── README.md
+```
 
-🛠️ Technologies & Tools
+## Key Findings
+- Overall average AQI: **165.37**
+- Ahmedabad recorded the highest overall city average AQI.
+- Aizawl recorded the lowest overall city average AQI.
+- November had the highest average AQI among the months.
+- July had the lowest average AQI among the months.
+- CO showed the strongest correlation with AQI among the available pollutants.
 
-Programming: Python, SQL
+## Visualizations
+The project includes charts showing:
+- Average AQI by city
+- AQI category distribution
+- Yearly and monthly AQI trends
+- Delhi AQI trends
+- Pollutant correlation heatmap
+- City-wise AQI category comparisons
 
-Data Analysis: Pandas, NumPy, Excel
+## Methodology
+1. Data collection
+2. Data inspection
+3. Data cleaning and missing-value handling
+4. Exploratory data analysis
+5. Data visualisation
+6. Interpretation of findings
 
-Visualization: Matplotlib, Seaborn, Power BI
+## Limitations
+This project analyses historical data only. It does not use machine learning, AI, or forecasting models. The year 2020 contains partial data only.
 
-Development: Git, GitHub, VS Code, Jupyter Notebook
+## Author
+**Peer Bilal Shah**
 
-Areas of Interest: Data Science, AI, Machine Learning, Data Cleaning, EDA
+BCA Graduate | Data Science
 
-🚀 Featured Projects
 
-My projects and practical learning work will be showcased here.
-
-📜 Certifications & Learning
-
-- Python for Data Science — IBM Cognitive Class
-- Machine Learning Terminology and Process — AWS Training
-- Data Science and Analytics learning
-
-🤝 Let's Connect
-
-- GitHub: https://github.com/peerbilalshah
-- Portfolio: https://peerbilalshah.github.io/
-- LinkedIn: https://www.linkedin.com/in/peer-bilal-shah-62b924286/
-
----
-
-⭐ Thanks for visiting my profile!
